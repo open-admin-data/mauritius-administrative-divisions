@@ -25,5 +25,9 @@
     "lon": "57.714"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/flacq/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

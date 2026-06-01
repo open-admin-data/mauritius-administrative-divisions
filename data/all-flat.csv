@@ -1,13 +1,14 @@
-id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.district,children_count.city,zip_codes,geo.lat,geo.lon
-MU11,1,District,District,Port-Louis,Port Louis,port-louis,MU11,,,,,,2,,-20.169,57.514
-MU12,1,District,District,Pamplemousses,Pamplemousses,pamplemousses,MU12,,,,,,19,,-20.098,57.572
-MU13,1,District,District,Riviиre du Rempart,Riviere du Rempart,riviere-du-rempart,MU13,,,,,,0,,,
-MU14,1,District,District,Flacq,Flacq,flacq,MU14,,,,,,8,,-20.222,57.714
-MU15,1,District,District,Grand Port,Grand Port,grand-port,MU15,,,,,,11,,-20.404,57.652
-MU16,1,District,District,Savannah,Savanne,savanne,MU16,,,,,,8,,-20.458,57.497
-MU17,1,District,District,Plaines Wilhems,Plaine Wilhems,plaine-wilhems,MU17,,,,,,46,,-20.302,57.519
-MU18,1,District,District,Moka,Moka,moka,MU18,,,,,,9,,-20.252,57.57
-MU19,1,District,District,Riviиre Noire,Black River,black-river,MU19,,,,,,6,,-20.326,57.391
-MU21,1,District,District,Оle Rodrigues,Rodriguez Island,rodriguez-island,MU21,,,,,,2,,-19.719,63.416
-MU22,1,District,District,Agalйga Islands,North Islands,north-islands,MU22,,,,,,0,,,
-MU23,1,District,District,Cargados Carajos Shoals,Saint Brandon Islands,saint-brandon-islands,MU23,,,,,,0,,,
+# Data from Open Admin Data (https://openadmindata.org/mu/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/mauritius-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.district,children_count.city,zip_codes,geo.lat,geo.lon,source_url
+MU11,1,District,District,Port-Louis,Port Louis,port-louis,MU11,,,,,,2,,-20.169,57.514,https://openadmindata.org/mu/districts/port-louis/
+MU12,1,District,District,Pamplemousses,Pamplemousses,pamplemousses,MU12,,,,,,19,,-20.098,57.572,https://openadmindata.org/mu/districts/pamplemousses/
+MU13,1,District,District,Riviиre du Rempart,Riviere du Rempart,riviere-du-rempart,MU13,,,,,,0,,,,https://openadmindata.org/mu/districts/riviere-du-rempart/
+MU14,1,District,District,Flacq,Flacq,flacq,MU14,,,,,,8,,-20.222,57.714,https://openadmindata.org/mu/districts/flacq/
+MU15,1,District,District,Grand Port,Grand Port,grand-port,MU15,,,,,,11,,-20.404,57.652,https://openadmindata.org/mu/districts/grand-port/
+MU16,1,District,District,Savannah,Savanne,savanne,MU16,,,,,,8,,-20.458,57.497,https://openadmindata.org/mu/districts/savanne/
+MU17,1,District,District,Plaines Wilhems,Plaine Wilhems,plaine-wilhems,MU17,,,,,,46,,-20.302,57.519,https://openadmindata.org/mu/districts/plaine-wilhems/
+MU18,1,District,District,Moka,Moka,moka,MU18,,,,,,9,,-20.252,57.57,https://openadmindata.org/mu/districts/moka/
+MU19,1,District,District,Riviиre Noire,Black River,black-river,MU19,,,,,,6,,-20.326,57.391,https://openadmindata.org/mu/districts/black-river/
+MU21,1,District,District,Оle Rodrigues,Rodriguez Island,rodriguez-island,MU21,,,,,,2,,-19.719,63.416,https://openadmindata.org/mu/districts/rodriguez-island/
+MU22,1,District,District,Agalйga Islands,North Islands,north-islands,MU22,,,,,,0,,,,https://openadmindata.org/mu/districts/north-islands/
+MU23,1,District,District,Cargados Carajos Shoals,Saint Brandon Islands,saint-brandon-islands,MU23,,,,,,0,,,,https://openadmindata.org/mu/districts/saint-brandon-islands/

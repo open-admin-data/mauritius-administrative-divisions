@@ -25,5 +25,9 @@
     "lon": "57.519"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/plaine-wilhems/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

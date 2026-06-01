@@ -25,5 +25,9 @@
     "lon": "57.572"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/pamplemousses/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

@@ -25,5 +25,9 @@
     "lon": null
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/saint-brandon-islands/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

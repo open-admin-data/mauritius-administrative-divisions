@@ -1,1499 +1,1502 @@
-[
-  {
-    "id": "MU19",
-    "name": {
-      "local": "Riviиre Noire",
-      "en": "Black River",
-      "slug": "black-river"
-    },
-    "code": {
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/mu/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/mauritius-administrative-divisions",
+  "data": [
+    {
       "id": "MU19",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU19_bambous",
-        "name": {
-          "local": "Bambous",
-          "en": "Bambous",
-          "slug": "bambous"
-        },
-        "code": {
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      },
+      "code": {
+        "id": "MU19",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU19_bambous",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU19_tamarin",
-        "name": {
-          "local": "Tamarin",
-          "en": "Tamarin",
-          "slug": "tamarin"
+          "name": {
+            "local": "Bambous",
+            "en": "Bambous",
+            "slug": "bambous"
+          },
+          "code": {
+            "id": "MU19_bambous",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU19_tamarin",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU19_richelieu",
-        "name": {
-          "local": "Richelieu",
-          "en": "Richelieu",
-          "slug": "richelieu"
+          "name": {
+            "local": "Tamarin",
+            "en": "Tamarin",
+            "slug": "tamarin"
+          },
+          "code": {
+            "id": "MU19_tamarin",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU19_richelieu",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU19_petite-rivire",
-        "name": {
-          "local": "Petite Rivière",
-          "en": "Petite Rivière",
-          "slug": "petite-rivire"
+          "name": {
+            "local": "Richelieu",
+            "en": "Richelieu",
+            "slug": "richelieu"
+          },
+          "code": {
+            "id": "MU19_richelieu",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU19_petite-rivire",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU19_mare-samson",
-        "name": {
-          "local": "Mare Samson",
-          "en": "Mare Samson",
-          "slug": "mare-samson"
+          "name": {
+            "local": "Petite Rivière",
+            "en": "Petite Rivière",
+            "slug": "petite-rivire"
+          },
+          "code": {
+            "id": "MU19_petite-rivire",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU19_mare-samson",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU19_petit-verger",
-        "name": {
-          "local": "Petit Verger",
-          "en": "Petit Verger",
-          "slug": "petit-verger"
+          "name": {
+            "local": "Mare Samson",
+            "en": "Mare Samson",
+            "slug": "mare-samson"
+          },
+          "code": {
+            "id": "MU19_mare-samson",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU19_petit-verger",
-          "iso": null
+          "name": {
+            "local": "Petit Verger",
+            "en": "Petit Verger",
+            "slug": "petit-verger"
+          },
+          "code": {
+            "id": "MU19_petit-verger",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU14",
-    "name": {
-      "local": "Flacq",
-      "en": "Flacq",
-      "slug": "flacq"
+      ]
     },
-    "code": {
+    {
       "id": "MU14",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU14_bel-air",
-        "name": {
-          "local": "Bel Air",
-          "en": "Bel Air",
-          "slug": "bel-air"
-        },
-        "code": {
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      },
+      "code": {
+        "id": "MU14",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU14_bel-air",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_centre-de-flacq",
-        "name": {
-          "local": "Centre de Flacq",
-          "en": "Centre de Flacq",
-          "slug": "centre-de-flacq"
+          "name": {
+            "local": "Bel Air",
+            "en": "Bel Air",
+            "slug": "bel-air"
+          },
+          "code": {
+            "id": "MU14_bel-air",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_centre-de-flacq",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_lalmatie",
-        "name": {
-          "local": "Lalmatie",
-          "en": "Lalmatie",
-          "slug": "lalmatie"
+          "name": {
+            "local": "Centre de Flacq",
+            "en": "Centre de Flacq",
+            "slug": "centre-de-flacq"
+          },
+          "code": {
+            "id": "MU14_centre-de-flacq",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_lalmatie",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_quatre-cocos",
-        "name": {
-          "local": "Quatre Cocos",
-          "en": "Quatre Cocos",
-          "slug": "quatre-cocos"
+          "name": {
+            "local": "Lalmatie",
+            "en": "Lalmatie",
+            "slug": "lalmatie"
+          },
+          "code": {
+            "id": "MU14_lalmatie",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_quatre-cocos",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_grand-dans-fond",
-        "name": {
-          "local": "Grand dans Fond",
-          "en": "Grand dans Fond",
-          "slug": "grand-dans-fond"
+          "name": {
+            "local": "Quatre Cocos",
+            "en": "Quatre Cocos",
+            "slug": "quatre-cocos"
+          },
+          "code": {
+            "id": "MU14_quatre-cocos",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_grand-dans-fond",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_mdine",
-        "name": {
-          "local": "Médine",
-          "en": "Médine",
-          "slug": "mdine"
+          "name": {
+            "local": "Grand dans Fond",
+            "en": "Grand dans Fond",
+            "slug": "grand-dans-fond"
+          },
+          "code": {
+            "id": "MU14_grand-dans-fond",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_mdine",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_bel-tang",
-        "name": {
-          "local": "Bel Étang",
-          "en": "Bel Étang",
-          "slug": "bel-tang"
+          "name": {
+            "local": "Médine",
+            "en": "Médine",
+            "slug": "mdine"
+          },
+          "code": {
+            "id": "MU14_mdine",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_bel-tang",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU14_belvdre",
-        "name": {
-          "local": "Belvédère",
-          "en": "Belvédère",
-          "slug": "belvdre"
+          "name": {
+            "local": "Bel Étang",
+            "en": "Bel Étang",
+            "slug": "bel-tang"
+          },
+          "code": {
+            "id": "MU14_bel-tang",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU14_belvdre",
-          "iso": null
+          "name": {
+            "local": "Belvédère",
+            "en": "Belvédère",
+            "slug": "belvdre"
+          },
+          "code": {
+            "id": "MU14_belvdre",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU15",
-    "name": {
-      "local": "Grand Port",
-      "en": "Grand Port",
-      "slug": "grand-port"
+      ]
     },
-    "code": {
+    {
       "id": "MU15",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU15_mahbourg",
-        "name": {
-          "local": "Mahébourg",
-          "en": "Mahébourg",
-          "slug": "mahbourg"
-        },
-        "code": {
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      },
+      "code": {
+        "id": "MU15",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU15_mahbourg",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_rose-belle",
-        "name": {
-          "local": "Rose Belle",
-          "en": "Rose Belle",
-          "slug": "rose-belle"
+          "name": {
+            "local": "Mahébourg",
+            "en": "Mahébourg",
+            "slug": "mahbourg"
+          },
+          "code": {
+            "id": "MU15_mahbourg",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_rose-belle",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_plaine-magnien",
-        "name": {
-          "local": "Plaine Magnien",
-          "en": "Plaine Magnien",
-          "slug": "plaine-magnien"
+          "name": {
+            "local": "Rose Belle",
+            "en": "Rose Belle",
+            "slug": "rose-belle"
+          },
+          "code": {
+            "id": "MU15_rose-belle",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_plaine-magnien",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_beau-vallon",
-        "name": {
-          "local": "Beau Vallon",
-          "en": "Beau Vallon",
-          "slug": "beau-vallon"
+          "name": {
+            "local": "Plaine Magnien",
+            "en": "Plaine Magnien",
+            "slug": "plaine-magnien"
+          },
+          "code": {
+            "id": "MU15_plaine-magnien",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_beau-vallon",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_trois-boutiques",
-        "name": {
-          "local": "Trois Boutiques",
-          "en": "Trois Boutiques",
-          "slug": "trois-boutiques"
+          "name": {
+            "local": "Beau Vallon",
+            "en": "Beau Vallon",
+            "slug": "beau-vallon"
+          },
+          "code": {
+            "id": "MU15_beau-vallon",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_trois-boutiques",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_ville-noire",
-        "name": {
-          "local": "Ville Noire",
-          "en": "Ville Noire",
-          "slug": "ville-noire"
+          "name": {
+            "local": "Trois Boutiques",
+            "en": "Trois Boutiques",
+            "slug": "trois-boutiques"
+          },
+          "code": {
+            "id": "MU15_trois-boutiques",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_ville-noire",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_la-rosa",
-        "name": {
-          "local": "La Rosa",
-          "en": "La Rosa",
-          "slug": "la-rosa"
+          "name": {
+            "local": "Ville Noire",
+            "en": "Ville Noire",
+            "slug": "ville-noire"
+          },
+          "code": {
+            "id": "MU15_ville-noire",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_la-rosa",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_new-grove",
-        "name": {
-          "local": "New Grove",
-          "en": "New Grove",
-          "slug": "new-grove"
+          "name": {
+            "local": "La Rosa",
+            "en": "La Rosa",
+            "slug": "la-rosa"
+          },
+          "code": {
+            "id": "MU15_la-rosa",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_new-grove",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_mare-dalbert",
-        "name": {
-          "local": "Mare d’Albert",
-          "en": "Mare d’Albert",
-          "slug": "mare-dalbert"
+          "name": {
+            "local": "New Grove",
+            "en": "New Grove",
+            "slug": "new-grove"
+          },
+          "code": {
+            "id": "MU15_new-grove",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_mare-dalbert",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_gros-billot",
-        "name": {
-          "local": "Gros Billot",
-          "en": "Gros Billot",
-          "slug": "gros-billot"
+          "name": {
+            "local": "Mare d’Albert",
+            "en": "Mare d’Albert",
+            "slug": "mare-dalbert"
+          },
+          "code": {
+            "id": "MU15_mare-dalbert",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_gros-billot",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU15_bois-doiseaux",
-        "name": {
-          "local": "Bois d’Oiseaux",
-          "en": "Bois d’Oiseaux",
-          "slug": "bois-doiseaux"
+          "name": {
+            "local": "Gros Billot",
+            "en": "Gros Billot",
+            "slug": "gros-billot"
+          },
+          "code": {
+            "id": "MU15_gros-billot",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU15_bois-doiseaux",
-          "iso": null
+          "name": {
+            "local": "Bois d’Oiseaux",
+            "en": "Bois d’Oiseaux",
+            "slug": "bois-doiseaux"
+          },
+          "code": {
+            "id": "MU15_bois-doiseaux",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU18",
-    "name": {
-      "local": "Moka",
-      "en": "Moka",
-      "slug": "moka"
+      ]
     },
-    "code": {
+    {
       "id": "MU18",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU18_quartier-militaire",
-        "name": {
-          "local": "Quartier Militaire",
-          "en": "Quartier Militaire",
-          "slug": "quartier-militaire"
-        },
-        "code": {
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      },
+      "code": {
+        "id": "MU18",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU18_quartier-militaire",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_moka",
-        "name": {
-          "local": "Moka",
-          "en": "Moka",
-          "slug": "moka"
+          "name": {
+            "local": "Quartier Militaire",
+            "en": "Quartier Militaire",
+            "slug": "quartier-militaire"
+          },
+          "code": {
+            "id": "MU18_quartier-militaire",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_moka",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_saint-pierre",
-        "name": {
-          "local": "Saint Pierre",
-          "en": "Saint Pierre",
-          "slug": "saint-pierre"
+          "name": {
+            "local": "Moka",
+            "en": "Moka",
+            "slug": "moka"
+          },
+          "code": {
+            "id": "MU18_moka",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_saint-pierre",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_rivire-baptiste",
-        "name": {
-          "local": "Rivière Baptiste",
-          "en": "Rivière Baptiste",
-          "slug": "rivire-baptiste"
+          "name": {
+            "local": "Saint Pierre",
+            "en": "Saint Pierre",
+            "slug": "saint-pierre"
+          },
+          "code": {
+            "id": "MU18_saint-pierre",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_rivire-baptiste",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_petit-verger",
-        "name": {
-          "local": "Petit Verger",
-          "en": "Petit Verger",
-          "slug": "petit-verger"
+          "name": {
+            "local": "Rivière Baptiste",
+            "en": "Rivière Baptiste",
+            "slug": "rivire-baptiste"
+          },
+          "code": {
+            "id": "MU18_rivire-baptiste",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_petit-verger",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_belle-rose",
-        "name": {
-          "local": "Belle Rose",
-          "en": "Belle Rose",
-          "slug": "belle-rose"
+          "name": {
+            "local": "Petit Verger",
+            "en": "Petit Verger",
+            "slug": "petit-verger"
+          },
+          "code": {
+            "id": "MU18_petit-verger",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_belle-rose",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_mon-dsert",
-        "name": {
-          "local": "Mon Désert",
-          "en": "Mon Désert",
-          "slug": "mon-dsert"
+          "name": {
+            "local": "Belle Rose",
+            "en": "Belle Rose",
+            "slug": "belle-rose"
+          },
+          "code": {
+            "id": "MU18_belle-rose",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_mon-dsert",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_camp-auguste",
-        "name": {
-          "local": "Camp Auguste",
-          "en": "Camp Auguste",
-          "slug": "camp-auguste"
+          "name": {
+            "local": "Mon Désert",
+            "en": "Mon Désert",
+            "slug": "mon-dsert"
+          },
+          "code": {
+            "id": "MU18_mon-dsert",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_camp-auguste",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU18_cte-dor",
-        "name": {
-          "local": "Côte d’Or",
-          "en": "Côte d’Or",
-          "slug": "cte-dor"
+          "name": {
+            "local": "Camp Auguste",
+            "en": "Camp Auguste",
+            "slug": "camp-auguste"
+          },
+          "code": {
+            "id": "MU18_camp-auguste",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU18_cte-dor",
-          "iso": null
+          "name": {
+            "local": "Côte d’Or",
+            "en": "Côte d’Or",
+            "slug": "cte-dor"
+          },
+          "code": {
+            "id": "MU18_cte-dor",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU12",
-    "name": {
-      "local": "Pamplemousses",
-      "en": "Pamplemousses",
-      "slug": "pamplemousses"
+      ]
     },
-    "code": {
+    {
       "id": "MU12",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU12_triolet",
-        "name": {
-          "local": "Triolet",
-          "en": "Triolet",
-          "slug": "triolet"
-        },
-        "code": {
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      },
+      "code": {
+        "id": "MU12",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU12_triolet",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_le-hochet",
-        "name": {
-          "local": "Le Hochet",
-          "en": "Le Hochet",
-          "slug": "le-hochet"
+          "name": {
+            "local": "Triolet",
+            "en": "Triolet",
+            "slug": "triolet"
+          },
+          "code": {
+            "id": "MU12_triolet",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_le-hochet",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_baie-du-tombeau",
-        "name": {
-          "local": "Baie du Tombeau",
-          "en": "Baie du Tombeau",
-          "slug": "baie-du-tombeau"
+          "name": {
+            "local": "Le Hochet",
+            "en": "Le Hochet",
+            "slug": "le-hochet"
+          },
+          "code": {
+            "id": "MU12_le-hochet",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_baie-du-tombeau",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_fond-du-sac",
-        "name": {
-          "local": "Fond du Sac",
-          "en": "Fond du Sac",
-          "slug": "fond-du-sac"
+          "name": {
+            "local": "Baie du Tombeau",
+            "en": "Baie du Tombeau",
+            "slug": "baie-du-tombeau"
+          },
+          "code": {
+            "id": "MU12_baie-du-tombeau",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_fond-du-sac",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_arsenal",
-        "name": {
-          "local": "Arsenal",
-          "en": "Arsenal",
-          "slug": "arsenal"
+          "name": {
+            "local": "Fond du Sac",
+            "en": "Fond du Sac",
+            "slug": "fond-du-sac"
+          },
+          "code": {
+            "id": "MU12_fond-du-sac",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_arsenal",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_crve-coeur",
-        "name": {
-          "local": "Crève Coeur",
-          "en": "Crève Coeur",
-          "slug": "crve-coeur"
+          "name": {
+            "local": "Arsenal",
+            "en": "Arsenal",
+            "slug": "arsenal"
+          },
+          "code": {
+            "id": "MU12_arsenal",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_crve-coeur",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_terre-rouge",
-        "name": {
-          "local": "Terre Rouge",
-          "en": "Terre Rouge",
-          "slug": "terre-rouge"
+          "name": {
+            "local": "Crève Coeur",
+            "en": "Crève Coeur",
+            "slug": "crve-coeur"
+          },
+          "code": {
+            "id": "MU12_crve-coeur",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_terre-rouge",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_riche-terre",
-        "name": {
-          "local": "Riche Terre",
-          "en": "Riche Terre",
-          "slug": "riche-terre"
+          "name": {
+            "local": "Terre Rouge",
+            "en": "Terre Rouge",
+            "slug": "terre-rouge"
+          },
+          "code": {
+            "id": "MU12_terre-rouge",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_riche-terre",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_bois-marchand",
-        "name": {
-          "local": "Bois Marchand",
-          "en": "Bois Marchand",
-          "slug": "bois-marchand"
+          "name": {
+            "local": "Riche Terre",
+            "en": "Riche Terre",
+            "slug": "riche-terre"
+          },
+          "code": {
+            "id": "MU12_riche-terre",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_bois-marchand",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_bois-pignolet",
-        "name": {
-          "local": "Bois Pignolet",
-          "en": "Bois Pignolet",
-          "slug": "bois-pignolet"
+          "name": {
+            "local": "Bois Marchand",
+            "en": "Bois Marchand",
+            "slug": "bois-marchand"
+          },
+          "code": {
+            "id": "MU12_bois-marchand",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_bois-pignolet",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_la-cocoterie",
-        "name": {
-          "local": "La Cocoterie",
-          "en": "La Cocoterie",
-          "slug": "la-cocoterie"
+          "name": {
+            "local": "Bois Pignolet",
+            "en": "Bois Pignolet",
+            "slug": "bois-pignolet"
+          },
+          "code": {
+            "id": "MU12_bois-pignolet",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_la-cocoterie",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_lonbourg",
-        "name": {
-          "local": "Léonbourg",
-          "en": "Léonbourg",
-          "slug": "lonbourg"
+          "name": {
+            "local": "La Cocoterie",
+            "en": "La Cocoterie",
+            "slug": "la-cocoterie"
+          },
+          "code": {
+            "id": "MU12_la-cocoterie",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_lonbourg",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_richeterre",
-        "name": {
-          "local": "Richeterre",
-          "en": "Richeterre",
-          "slug": "richeterre"
+          "name": {
+            "local": "Léonbourg",
+            "en": "Léonbourg",
+            "slug": "lonbourg"
+          },
+          "code": {
+            "id": "MU12_lonbourg",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_richeterre",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_morcellemont-saint-andr",
-        "name": {
-          "local": "Morcellemont Saint André",
-          "en": "Morcellemont Saint André",
-          "slug": "morcellemont-saint-andr"
+          "name": {
+            "local": "Richeterre",
+            "en": "Richeterre",
+            "slug": "richeterre"
+          },
+          "code": {
+            "id": "MU12_richeterre",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_morcellemont-saint-andr",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_khoyratty",
-        "name": {
-          "local": "Khoyratty",
-          "en": "Khoyratty",
-          "slug": "khoyratty"
+          "name": {
+            "local": "Morcellemont Saint André",
+            "en": "Morcellemont Saint André",
+            "slug": "morcellemont-saint-andr"
+          },
+          "code": {
+            "id": "MU12_morcellemont-saint-andr",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_khoyratty",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_solitude",
-        "name": {
-          "local": "Solitude",
-          "en": "Solitude",
-          "slug": "solitude"
+          "name": {
+            "local": "Khoyratty",
+            "en": "Khoyratty",
+            "slug": "khoyratty"
+          },
+          "code": {
+            "id": "MU12_khoyratty",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_solitude",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_bon-air",
-        "name": {
-          "local": "Bon Air",
-          "en": "Bon Air",
-          "slug": "bon-air"
+          "name": {
+            "local": "Solitude",
+            "en": "Solitude",
+            "slug": "solitude"
+          },
+          "code": {
+            "id": "MU12_solitude",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_bon-air",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_trou-aux-biches",
-        "name": {
-          "local": "Trou aux Biches",
-          "en": "Trou aux Biches",
-          "slug": "trou-aux-biches"
+          "name": {
+            "local": "Bon Air",
+            "en": "Bon Air",
+            "slug": "bon-air"
+          },
+          "code": {
+            "id": "MU12_bon-air",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_trou-aux-biches",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU12_long-mountain",
-        "name": {
-          "local": "Long Mountain",
-          "en": "Long Mountain",
-          "slug": "long-mountain"
+          "name": {
+            "local": "Trou aux Biches",
+            "en": "Trou aux Biches",
+            "slug": "trou-aux-biches"
+          },
+          "code": {
+            "id": "MU12_trou-aux-biches",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU12_long-mountain",
-          "iso": null
+          "name": {
+            "local": "Long Mountain",
+            "en": "Long Mountain",
+            "slug": "long-mountain"
+          },
+          "code": {
+            "id": "MU12_long-mountain",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU17",
-    "name": {
-      "local": "Plaines Wilhems",
-      "en": "Plaine Wilhems",
-      "slug": "plaine-wilhems"
+      ]
     },
-    "code": {
+    {
       "id": "MU17",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU17_quatre-bornes",
-        "name": {
-          "local": "Quatre Bornes",
-          "en": "Quatre Bornes",
-          "slug": "quatre-bornes"
-        },
-        "code": {
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      },
+      "code": {
+        "id": "MU17",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU17_quatre-bornes",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_curepipe",
-        "name": {
-          "local": "Curepipe",
-          "en": "Curepipe",
-          "slug": "curepipe"
+          "name": {
+            "local": "Quatre Bornes",
+            "en": "Quatre Bornes",
+            "slug": "quatre-bornes"
+          },
+          "code": {
+            "id": "MU17_quatre-bornes",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_curepipe",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_ebne",
-        "name": {
-          "local": "Ebène",
-          "en": "Ebène",
-          "slug": "ebne"
+          "name": {
+            "local": "Curepipe",
+            "en": "Curepipe",
+            "slug": "curepipe"
+          },
+          "code": {
+            "id": "MU17_curepipe",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_ebne",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_la-marie",
-        "name": {
-          "local": "La Marie",
-          "en": "La Marie",
-          "slug": "la-marie"
+          "name": {
+            "local": "Ebène",
+            "en": "Ebène",
+            "slug": "ebne"
+          },
+          "code": {
+            "id": "MU17_ebne",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_la-marie",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_rose-hill",
-        "name": {
-          "local": "Rose Hill",
-          "en": "Rose Hill",
-          "slug": "rose-hill"
+          "name": {
+            "local": "La Marie",
+            "en": "La Marie",
+            "slug": "la-marie"
+          },
+          "code": {
+            "id": "MU17_la-marie",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_rose-hill",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_plaisance",
-        "name": {
-          "local": "Plaisance",
-          "en": "Plaisance",
-          "slug": "plaisance"
+          "name": {
+            "local": "Rose Hill",
+            "en": "Rose Hill",
+            "slug": "rose-hill"
+          },
+          "code": {
+            "id": "MU17_rose-hill",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_plaisance",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_stanley",
-        "name": {
-          "local": "Stanley",
-          "en": "Stanley",
-          "slug": "stanley"
+          "name": {
+            "local": "Plaisance",
+            "en": "Plaisance",
+            "slug": "plaisance"
+          },
+          "code": {
+            "id": "MU17_plaisance",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_stanley",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_beau-bassin",
-        "name": {
-          "local": "Beau Bassin",
-          "en": "Beau Bassin",
-          "slug": "beau-bassin"
+          "name": {
+            "local": "Stanley",
+            "en": "Stanley",
+            "slug": "stanley"
+          },
+          "code": {
+            "id": "MU17_stanley",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_beau-bassin",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_la-source",
-        "name": {
-          "local": "La Source",
-          "en": "La Source",
-          "slug": "la-source"
+          "name": {
+            "local": "Beau Bassin",
+            "en": "Beau Bassin",
+            "slug": "beau-bassin"
+          },
+          "code": {
+            "id": "MU17_beau-bassin",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_la-source",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_engrais-martial",
-        "name": {
-          "local": "Engrais Martial",
-          "en": "Engrais Martial",
-          "slug": "engrais-martial"
+          "name": {
+            "local": "La Source",
+            "en": "La Source",
+            "slug": "la-source"
+          },
+          "code": {
+            "id": "MU17_la-source",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_engrais-martial",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_floral",
-        "name": {
-          "local": "Floréal",
-          "en": "Floréal",
-          "slug": "floral"
+          "name": {
+            "local": "Engrais Martial",
+            "en": "Engrais Martial",
+            "slug": "engrais-martial"
+          },
+          "code": {
+            "id": "MU17_engrais-martial",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_floral",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_eaux-coule",
-        "name": {
-          "local": "Eaux Coulée",
-          "en": "Eaux Coulée",
-          "slug": "eaux-coule"
+          "name": {
+            "local": "Floréal",
+            "en": "Floréal",
+            "slug": "floral"
+          },
+          "code": {
+            "id": "MU17_floral",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_eaux-coule",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_malherbes",
-        "name": {
-          "local": "Malherbes",
-          "en": "Malherbes",
-          "slug": "malherbes"
+          "name": {
+            "local": "Eaux Coulée",
+            "en": "Eaux Coulée",
+            "slug": "eaux-coule"
+          },
+          "code": {
+            "id": "MU17_eaux-coule",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_malherbes",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_carreau-la-liane",
-        "name": {
-          "local": "Carreau La Liane",
-          "en": "Carreau La Liane",
-          "slug": "carreau-la-liane"
+          "name": {
+            "local": "Malherbes",
+            "en": "Malherbes",
+            "slug": "malherbes"
+          },
+          "code": {
+            "id": "MU17_malherbes",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_carreau-la-liane",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_pellegrin",
-        "name": {
-          "local": "Pellegrin",
-          "en": "Pellegrin",
-          "slug": "pellegrin"
+          "name": {
+            "local": "Carreau La Liane",
+            "en": "Carreau La Liane",
+            "slug": "carreau-la-liane"
+          },
+          "code": {
+            "id": "MU17_carreau-la-liane",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_pellegrin",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_camp-caval",
-        "name": {
-          "local": "Camp Caval",
-          "en": "Camp Caval",
-          "slug": "camp-caval"
+          "name": {
+            "local": "Pellegrin",
+            "en": "Pellegrin",
+            "slug": "pellegrin"
+          },
+          "code": {
+            "id": "MU17_pellegrin",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_camp-caval",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_petit-camp",
-        "name": {
-          "local": "Petit Camp",
-          "en": "Petit Camp",
-          "slug": "petit-camp"
+          "name": {
+            "local": "Camp Caval",
+            "en": "Camp Caval",
+            "slug": "camp-caval"
+          },
+          "code": {
+            "id": "MU17_camp-caval",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_petit-camp",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_chbel",
-        "name": {
-          "local": "Chébel",
-          "en": "Chébel",
-          "slug": "chbel"
+          "name": {
+            "local": "Petit Camp",
+            "en": "Petit Camp",
+            "slug": "petit-camp"
+          },
+          "code": {
+            "id": "MU17_petit-camp",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_chbel",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_les-casernes",
-        "name": {
-          "local": "Les Casernes",
-          "en": "Les Casernes",
-          "slug": "les-casernes"
+          "name": {
+            "local": "Chébel",
+            "en": "Chébel",
+            "slug": "chbel"
+          },
+          "code": {
+            "id": "MU17_chbel",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_les-casernes",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_la-rotraite",
-        "name": {
-          "local": "La Rotraite",
-          "en": "La Rotraite",
-          "slug": "la-rotraite"
+          "name": {
+            "local": "Les Casernes",
+            "en": "Les Casernes",
+            "slug": "les-casernes"
+          },
+          "code": {
+            "id": "MU17_les-casernes",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_la-rotraite",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_coromandel",
-        "name": {
-          "local": "Coromandel",
-          "en": "Coromandel",
-          "slug": "coromandel"
+          "name": {
+            "local": "La Rotraite",
+            "en": "La Rotraite",
+            "slug": "la-rotraite"
+          },
+          "code": {
+            "id": "MU17_la-rotraite",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_coromandel",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_belle-toile",
-        "name": {
-          "local": "Belle Étoile",
-          "en": "Belle Étoile",
-          "slug": "belle-toile"
+          "name": {
+            "local": "Coromandel",
+            "en": "Coromandel",
+            "slug": "coromandel"
+          },
+          "code": {
+            "id": "MU17_coromandel",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_belle-toile",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_forest-side",
-        "name": {
-          "local": "Forest Side",
-          "en": "Forest Side",
-          "slug": "forest-side"
+          "name": {
+            "local": "Belle Étoile",
+            "en": "Belle Étoile",
+            "slug": "belle-toile"
+          },
+          "code": {
+            "id": "MU17_belle-toile",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_forest-side",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_engrais-cathan",
-        "name": {
-          "local": "Engrais Cathan",
-          "en": "Engrais Cathan",
-          "slug": "engrais-cathan"
+          "name": {
+            "local": "Forest Side",
+            "en": "Forest Side",
+            "slug": "forest-side"
+          },
+          "code": {
+            "id": "MU17_forest-side",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_engrais-cathan",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_solfrino",
-        "name": {
-          "local": "Solférino",
-          "en": "Solférino",
-          "slug": "solfrino"
+          "name": {
+            "local": "Engrais Cathan",
+            "en": "Engrais Cathan",
+            "slug": "engrais-cathan"
+          },
+          "code": {
+            "id": "MU17_engrais-cathan",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_solfrino",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_bonne-terre",
-        "name": {
-          "local": "Bonne Terre",
-          "en": "Bonne Terre",
-          "slug": "bonne-terre"
+          "name": {
+            "local": "Solférino",
+            "en": "Solférino",
+            "slug": "solfrino"
+          },
+          "code": {
+            "id": "MU17_solfrino",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_bonne-terre",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_river-side",
-        "name": {
-          "local": "River Side",
-          "en": "River Side",
-          "slug": "river-side"
+          "name": {
+            "local": "Bonne Terre",
+            "en": "Bonne Terre",
+            "slug": "bonne-terre"
+          },
+          "code": {
+            "id": "MU17_bonne-terre",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_river-side",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_trianon",
-        "name": {
-          "local": "Trianon",
-          "en": "Trianon",
-          "slug": "trianon"
+          "name": {
+            "local": "River Side",
+            "en": "River Side",
+            "slug": "river-side"
+          },
+          "code": {
+            "id": "MU17_river-side",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_trianon",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_vacoas",
-        "name": {
-          "local": "Vacoas",
-          "en": "Vacoas",
-          "slug": "vacoas"
+          "name": {
+            "local": "Trianon",
+            "en": "Trianon",
+            "slug": "trianon"
+          },
+          "code": {
+            "id": "MU17_trianon",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_vacoas",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_holyrood",
-        "name": {
-          "local": "Holyrood",
-          "en": "Holyrood",
-          "slug": "holyrood"
+          "name": {
+            "local": "Vacoas",
+            "en": "Vacoas",
+            "slug": "vacoas"
+          },
+          "code": {
+            "id": "MU17_vacoas",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_holyrood",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_camp-la-savanne",
-        "name": {
-          "local": "Camp La Savanne",
-          "en": "Camp La Savanne",
-          "slug": "camp-la-savanne"
+          "name": {
+            "local": "Holyrood",
+            "en": "Holyrood",
+            "slug": "holyrood"
+          },
+          "code": {
+            "id": "MU17_holyrood",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_camp-la-savanne",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_camp-roches",
-        "name": {
-          "local": "Camp Roches",
-          "en": "Camp Roches",
-          "slug": "camp-roches"
+          "name": {
+            "local": "Camp La Savanne",
+            "en": "Camp La Savanne",
+            "slug": "camp-la-savanne"
+          },
+          "code": {
+            "id": "MU17_camp-la-savanne",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_camp-roches",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_mesnil",
-        "name": {
-          "local": "Mesnil",
-          "en": "Mesnil",
-          "slug": "mesnil"
+          "name": {
+            "local": "Camp Roches",
+            "en": "Camp Roches",
+            "slug": "camp-roches"
+          },
+          "code": {
+            "id": "MU17_camp-roches",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_mesnil",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_la-croise",
-        "name": {
-          "local": "La Croisée",
-          "en": "La Croisée",
-          "slug": "la-croise"
+          "name": {
+            "local": "Mesnil",
+            "en": "Mesnil",
+            "slug": "mesnil"
+          },
+          "code": {
+            "id": "MU17_mesnil",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_la-croise",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_glen-park",
-        "name": {
-          "local": "Glen Park",
-          "en": "Glen Park",
-          "slug": "glen-park"
+          "name": {
+            "local": "La Croisée",
+            "en": "La Croisée",
+            "slug": "la-croise"
+          },
+          "code": {
+            "id": "MU17_la-croise",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_glen-park",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_runion",
-        "name": {
-          "local": "Réunion",
-          "en": "Réunion",
-          "slug": "runion"
+          "name": {
+            "local": "Glen Park",
+            "en": "Glen Park",
+            "slug": "glen-park"
+          },
+          "code": {
+            "id": "MU17_glen-park",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_runion",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_camp-mapou",
-        "name": {
-          "local": "Camp Mapou",
-          "en": "Camp Mapou",
-          "slug": "camp-mapou"
+          "name": {
+            "local": "Réunion",
+            "en": "Réunion",
+            "slug": "runion"
+          },
+          "code": {
+            "id": "MU17_runion",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_camp-mapou",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_phoenix",
-        "name": {
-          "local": "Phoenix",
-          "en": "Phoenix",
-          "slug": "phoenix"
+          "name": {
+            "local": "Camp Mapou",
+            "en": "Camp Mapou",
+            "slug": "camp-mapou"
+          },
+          "code": {
+            "id": "MU17_camp-mapou",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_phoenix",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_saint-paul",
-        "name": {
-          "local": "Saint Paul",
-          "en": "Saint Paul",
-          "slug": "saint-paul"
+          "name": {
+            "local": "Phoenix",
+            "en": "Phoenix",
+            "slug": "phoenix"
+          },
+          "code": {
+            "id": "MU17_phoenix",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_saint-paul",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_camp-fouquereaux",
-        "name": {
-          "local": "Camp Fouquereaux",
-          "en": "Camp Fouquereaux",
-          "slug": "camp-fouquereaux"
+          "name": {
+            "local": "Saint Paul",
+            "en": "Saint Paul",
+            "slug": "saint-paul"
+          },
+          "code": {
+            "id": "MU17_saint-paul",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_camp-fouquereaux",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_bagatelle",
-        "name": {
-          "local": "Bagatelle",
-          "en": "Bagatelle",
-          "slug": "bagatelle"
+          "name": {
+            "local": "Camp Fouquereaux",
+            "en": "Camp Fouquereaux",
+            "slug": "camp-fouquereaux"
+          },
+          "code": {
+            "id": "MU17_camp-fouquereaux",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_bagatelle",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_highlands",
-        "name": {
-          "local": "Highlands",
-          "en": "Highlands",
-          "slug": "highlands"
+          "name": {
+            "local": "Bagatelle",
+            "en": "Bagatelle",
+            "slug": "bagatelle"
+          },
+          "code": {
+            "id": "MU17_bagatelle",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_highlands",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_valentina",
-        "name": {
-          "local": "Valentina",
-          "en": "Valentina",
-          "slug": "valentina"
+          "name": {
+            "local": "Highlands",
+            "en": "Highlands",
+            "slug": "highlands"
+          },
+          "code": {
+            "id": "MU17_highlands",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_valentina",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_belle-terre",
-        "name": {
-          "local": "Belle Terre",
-          "en": "Belle Terre",
-          "slug": "belle-terre"
+          "name": {
+            "local": "Valentina",
+            "en": "Valentina",
+            "slug": "valentina"
+          },
+          "code": {
+            "id": "MU17_valentina",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_belle-terre",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_saint-antoine",
-        "name": {
-          "local": "Saint Antoine",
-          "en": "Saint Antoine",
-          "slug": "saint-antoine"
+          "name": {
+            "local": "Belle Terre",
+            "en": "Belle Terre",
+            "slug": "belle-terre"
+          },
+          "code": {
+            "id": "MU17_belle-terre",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_saint-antoine",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU17_cinq-arpents",
-        "name": {
-          "local": "Cinq Arpents",
-          "en": "Cinq Arpents",
-          "slug": "cinq-arpents"
+          "name": {
+            "local": "Saint Antoine",
+            "en": "Saint Antoine",
+            "slug": "saint-antoine"
+          },
+          "code": {
+            "id": "MU17_saint-antoine",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU17_cinq-arpents",
-          "iso": null
+          "name": {
+            "local": "Cinq Arpents",
+            "en": "Cinq Arpents",
+            "slug": "cinq-arpents"
+          },
+          "code": {
+            "id": "MU17_cinq-arpents",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU11",
-    "name": {
-      "local": "Port-Louis",
-      "en": "Port Louis",
-      "slug": "port-louis"
+      ]
     },
-    "code": {
+    {
       "id": "MU11",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU11_port-louis",
-        "name": {
-          "local": "Port Louis",
-          "en": "Port Louis",
-          "slug": "port-louis"
-        },
-        "code": {
+      "name": {
+        "local": "Port-Louis",
+        "en": "Port Louis",
+        "slug": "port-louis"
+      },
+      "code": {
+        "id": "MU11",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU11_port-louis",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU11_grand-river-north-west",
-        "name": {
-          "local": "Grand River North West",
-          "en": "Grand River North West",
-          "slug": "grand-river-north-west"
+          "name": {
+            "local": "Port Louis",
+            "en": "Port Louis",
+            "slug": "port-louis"
+          },
+          "code": {
+            "id": "MU11_port-louis",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU11_grand-river-north-west",
-          "iso": null
+          "name": {
+            "local": "Grand River North West",
+            "en": "Grand River North West",
+            "slug": "grand-river-north-west"
+          },
+          "code": {
+            "id": "MU11_grand-river-north-west",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU13",
-    "name": {
-      "local": "Riviиre du Rempart",
-      "en": "Riviere du Rempart",
-      "slug": "riviere-du-rempart"
+      ]
     },
-    "code": {
+    {
       "id": "MU13",
-      "iso": null
+      "name": {
+        "local": "Riviиre du Rempart",
+        "en": "Riviere du Rempart",
+        "slug": "riviere-du-rempart"
+      },
+      "code": {
+        "id": "MU13",
+        "iso": null
+      },
+      "city": []
     },
-    "city": []
-  },
-  {
-    "id": "MU16",
-    "name": {
-      "local": "Savannah",
-      "en": "Savanne",
-      "slug": "savanne"
-    },
-    "code": {
+    {
       "id": "MU16",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU16_surinam",
-        "name": {
-          "local": "Surinam",
-          "en": "Surinam",
-          "slug": "surinam"
-        },
-        "code": {
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      },
+      "code": {
+        "id": "MU16",
+        "iso": null
+      },
+      "city": [
+        {
           "id": "MU16_surinam",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_grand-bois",
-        "name": {
-          "local": "Grand Bois",
-          "en": "Grand Bois",
-          "slug": "grand-bois"
+          "name": {
+            "local": "Surinam",
+            "en": "Surinam",
+            "slug": "surinam"
+          },
+          "code": {
+            "id": "MU16_surinam",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_grand-bois",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_souillac",
-        "name": {
-          "local": "Souillac",
-          "en": "Souillac",
-          "slug": "souillac"
+          "name": {
+            "local": "Grand Bois",
+            "en": "Grand Bois",
+            "slug": "grand-bois"
+          },
+          "code": {
+            "id": "MU16_grand-bois",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_souillac",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_bel-ombre",
-        "name": {
-          "local": "Bel Ombre",
-          "en": "Bel Ombre",
-          "slug": "bel-ombre"
+          "name": {
+            "local": "Souillac",
+            "en": "Souillac",
+            "slug": "souillac"
+          },
+          "code": {
+            "id": "MU16_souillac",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_bel-ombre",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_lunion",
-        "name": {
-          "local": "L’Union",
-          "en": "L’Union",
-          "slug": "lunion"
+          "name": {
+            "local": "Bel Ombre",
+            "en": "Bel Ombre",
+            "slug": "bel-ombre"
+          },
+          "code": {
+            "id": "MU16_bel-ombre",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_lunion",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_pomponnette",
-        "name": {
-          "local": "Pomponnette",
-          "en": "Pomponnette",
-          "slug": "pomponnette"
+          "name": {
+            "local": "L’Union",
+            "en": "L’Union",
+            "slug": "lunion"
+          },
+          "code": {
+            "id": "MU16_lunion",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_pomponnette",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_saint-felix",
-        "name": {
-          "local": "Saint Felix",
-          "en": "Saint Felix",
-          "slug": "saint-felix"
+          "name": {
+            "local": "Pomponnette",
+            "en": "Pomponnette",
+            "slug": "pomponnette"
+          },
+          "code": {
+            "id": "MU16_pomponnette",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_saint-felix",
-          "iso": null
-        }
-      },
-      {
-        "id": "MU16_riambel",
-        "name": {
-          "local": "Riambel",
-          "en": "Riambel",
-          "slug": "riambel"
+          "name": {
+            "local": "Saint Felix",
+            "en": "Saint Felix",
+            "slug": "saint-felix"
+          },
+          "code": {
+            "id": "MU16_saint-felix",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU16_riambel",
-          "iso": null
+          "name": {
+            "local": "Riambel",
+            "en": "Riambel",
+            "slug": "riambel"
+          },
+          "code": {
+            "id": "MU16_riambel",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU23",
-    "name": {
-      "local": "Cargados Carajos Shoals",
-      "en": "Saint Brandon Islands",
-      "slug": "saint-brandon-islands"
+      ]
     },
-    "code": {
+    {
       "id": "MU23",
-      "iso": null
-    },
-    "city": []
-  },
-  {
-    "id": "MU21",
-    "name": {
-      "local": "Оle Rodrigues",
-      "en": "Rodriguez Island",
-      "slug": "rodriguez-island"
-    },
-    "code": {
-      "id": "MU21",
-      "iso": null
-    },
-    "city": [
-      {
-        "id": "MU21_port-mathurin",
-        "name": {
-          "local": "Port Mathurin",
-          "en": "Port Mathurin",
-          "slug": "port-mathurin"
-        },
-        "code": {
-          "id": "MU21_port-mathurin",
-          "iso": null
-        }
+      "name": {
+        "local": "Cargados Carajos Shoals",
+        "en": "Saint Brandon Islands",
+        "slug": "saint-brandon-islands"
       },
-      {
-        "id": "MU21_baie-aux-hutres",
-        "name": {
-          "local": "Baie aux Huîtres",
-          "en": "Baie aux Huîtres",
-          "slug": "baie-aux-hutres"
+      "code": {
+        "id": "MU23",
+        "iso": null
+      },
+      "city": []
+    },
+    {
+      "id": "MU21",
+      "name": {
+        "local": "Оle Rodrigues",
+        "en": "Rodriguez Island",
+        "slug": "rodriguez-island"
+      },
+      "code": {
+        "id": "MU21",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "MU21_port-mathurin",
+          "name": {
+            "local": "Port Mathurin",
+            "en": "Port Mathurin",
+            "slug": "port-mathurin"
+          },
+          "code": {
+            "id": "MU21_port-mathurin",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "MU21_baie-aux-hutres",
-          "iso": null
+          "name": {
+            "local": "Baie aux Huîtres",
+            "en": "Baie aux Huîtres",
+            "slug": "baie-aux-hutres"
+          },
+          "code": {
+            "id": "MU21_baie-aux-hutres",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "MU22",
-    "name": {
-      "local": "Agalйga Islands",
-      "en": "North Islands",
-      "slug": "north-islands"
+      ]
     },
-    "code": {
+    {
       "id": "MU22",
-      "iso": null
-    },
-    "city": []
-  }
-]
+      "name": {
+        "local": "Agalйga Islands",
+        "en": "North Islands",
+        "slug": "north-islands"
+      },
+      "code": {
+        "id": "MU22",
+        "iso": null
+      },
+      "city": []
+    }
+  ]
+}

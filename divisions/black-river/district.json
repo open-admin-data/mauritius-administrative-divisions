@@ -25,5 +25,9 @@
     "lon": "57.391"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/black-river/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

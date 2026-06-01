@@ -25,5 +25,9 @@
     "lon": null
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/riviere-du-rempart/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

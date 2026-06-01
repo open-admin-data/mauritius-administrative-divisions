@@ -26,7 +26,11 @@
       "lon": "57.391"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/black-river/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU14",
@@ -55,7 +59,11 @@
       "lon": "57.714"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/flacq/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU15",
@@ -84,7 +92,11 @@
       "lon": "57.652"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/grand-port/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU18",
@@ -113,7 +125,11 @@
       "lon": "57.57"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/moka/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU12",
@@ -142,7 +158,11 @@
       "lon": "57.572"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/pamplemousses/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU17",
@@ -171,7 +191,11 @@
       "lon": "57.519"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/plaine-wilhems/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU11",
@@ -200,7 +224,11 @@
       "lon": "57.514"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/port-louis/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU13",
@@ -229,7 +257,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/riviere-du-rempart/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU16",
@@ -258,7 +290,11 @@
       "lon": "57.497"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/savanne/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU23",
@@ -287,7 +323,11 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/saint-brandon-islands/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU21",
@@ -316,7 +356,11 @@
       "lon": "63.416"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/rodriguez-island/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   },
   {
     "id": "MU22",
@@ -345,6 +389,10 @@
       "lon": null
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/mu/districts/north-islands/",
+      "api": "https://openadmindata.org/api/mu/"
+    }
   }
 ]

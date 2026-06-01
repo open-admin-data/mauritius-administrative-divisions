@@ -25,5 +25,9 @@
     "lon": "57.57"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/moka/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

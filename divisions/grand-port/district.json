@@ -25,5 +25,9 @@
     "lon": "57.652"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/mu/districts/grand-port/",
+    "api": "https://openadmindata.org/api/mu/"
+  }
 }

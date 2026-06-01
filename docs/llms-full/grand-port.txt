@@ -1,0 +1,64 @@
+# Grand Port — Mauritius Administrative Divisions
+
+> 11 citys
+> Code: MU15
+> Coordinates: -20.404, 57.652
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Beau Vallon
+
+Code: MU15_beau-vallon, Coordinates: -20.425, 57.703
+
+
+### Bois d’Oiseaux
+
+Code: MU15_bois-doiseaux, Coordinates: -20.413, 57.6
+
+
+### Gros Billot
+
+Code: MU15_gros-billot, Coordinates: -20.416, 57.603
+
+
+### La Rosa
+
+Code: MU15_la-rosa, Coordinates: -20.414, 57.617
+
+
+### Mahébourg
+
+Code: MU15_mahbourg, Coordinates: -20.4, 57.7
+
+
+### Mare d’Albert
+
+Code: MU15_mare-dalbert, Coordinates: -20.419, 57.623
+
+
+### New Grove
+
+Code: MU15_new-grove, Coordinates: -20.409, 57.614
+
+
+### Plaine Magnien
+
+Code: MU15_plaine-magnien, Coordinates: -20.429, 57.653
+
+
+### Rose Belle
+
+Code: MU15_rose-belle, Coordinates: -20.402, 57.606
+
+
+### Trois Boutiques
+
+Code: MU15_trois-boutiques, Coordinates: -20.45, 57.656
+
+
+### Ville Noire
+
+Code: MU15_ville-noire, Coordinates: -20.402, 57.695
+
+

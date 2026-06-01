@@ -1,0 +1,45 @@
+{
+  "id": "MU18_quartier-militaire",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Quartier Militaire",
+    "en": "Quartier Militaire",
+    "slug": "quartier-militaire"
+  },
+  "code": {
+    "id": "MU18_quartier-militaire",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU18",
+    "level": 1,
+    "name": {
+      "local": "Moka",
+      "en": "Moka",
+      "slug": "moka"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.25",
+    "lon": "57.55"
+  },
+  "metadata": {},
+  "source": {}
+}

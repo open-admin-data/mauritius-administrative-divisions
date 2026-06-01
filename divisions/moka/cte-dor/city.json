@@ -1,0 +1,45 @@
+{
+  "id": "MU18_cte-dor",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Côte d’Or",
+    "en": "Côte d’Or",
+    "slug": "cte-dor"
+  },
+  "code": {
+    "id": "MU18_cte-dor",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU18",
+    "level": 1,
+    "name": {
+      "local": "Moka",
+      "en": "Moka",
+      "slug": "moka"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.249",
+    "lon": "57.536"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MU14_mdine",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Médine",
+    "en": "Médine",
+    "slug": "mdine"
+  },
+  "code": {
+    "id": "MU14_mdine",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU14",
+    "level": 1,
+    "name": {
+      "local": "Flacq",
+      "en": "Flacq",
+      "slug": "flacq"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.242",
+    "lon": "57.642"
+  },
+  "metadata": {},
+  "source": {}
+}

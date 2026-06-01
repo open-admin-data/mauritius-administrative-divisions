@@ -1,0 +1,45 @@
+{
+  "id": "MU19_petite-rivire",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Petite Rivière",
+    "en": "Petite Rivière",
+    "slug": "petite-rivire"
+  },
+  "code": {
+    "id": "MU19_petite-rivire",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU19",
+    "level": 1,
+    "name": {
+      "local": "Riviиre Noire",
+      "en": "Black River",
+      "slug": "black-river"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.189",
+    "lon": "57.445"
+  },
+  "metadata": {},
+  "source": {}
+}

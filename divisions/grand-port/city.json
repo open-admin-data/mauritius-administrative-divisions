@@ -1,0 +1,497 @@
+[
+  {
+    "id": "MU15_beau-vallon",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Beau Vallon",
+      "en": "Beau Vallon",
+      "slug": "beau-vallon"
+    },
+    "code": {
+      "id": "MU15_beau-vallon",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.425",
+      "lon": "57.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_bois-doiseaux",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bois d’Oiseaux",
+      "en": "Bois d’Oiseaux",
+      "slug": "bois-doiseaux"
+    },
+    "code": {
+      "id": "MU15_bois-doiseaux",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.413",
+      "lon": "57.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_gros-billot",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Gros Billot",
+      "en": "Gros Billot",
+      "slug": "gros-billot"
+    },
+    "code": {
+      "id": "MU15_gros-billot",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.416",
+      "lon": "57.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_la-rosa",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Rosa",
+      "en": "La Rosa",
+      "slug": "la-rosa"
+    },
+    "code": {
+      "id": "MU15_la-rosa",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.414",
+      "lon": "57.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_mahbourg",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mahébourg",
+      "en": "Mahébourg",
+      "slug": "mahbourg"
+    },
+    "code": {
+      "id": "MU15_mahbourg",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.4",
+      "lon": "57.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_mare-dalbert",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mare d’Albert",
+      "en": "Mare d’Albert",
+      "slug": "mare-dalbert"
+    },
+    "code": {
+      "id": "MU15_mare-dalbert",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.419",
+      "lon": "57.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_new-grove",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "New Grove",
+      "en": "New Grove",
+      "slug": "new-grove"
+    },
+    "code": {
+      "id": "MU15_new-grove",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.409",
+      "lon": "57.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_plaine-magnien",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Plaine Magnien",
+      "en": "Plaine Magnien",
+      "slug": "plaine-magnien"
+    },
+    "code": {
+      "id": "MU15_plaine-magnien",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.429",
+      "lon": "57.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_rose-belle",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Rose Belle",
+      "en": "Rose Belle",
+      "slug": "rose-belle"
+    },
+    "code": {
+      "id": "MU15_rose-belle",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.402",
+      "lon": "57.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_trois-boutiques",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Trois Boutiques",
+      "en": "Trois Boutiques",
+      "slug": "trois-boutiques"
+    },
+    "code": {
+      "id": "MU15_trois-boutiques",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.45",
+      "lon": "57.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_ville-noire",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Ville Noire",
+      "en": "Ville Noire",
+      "slug": "ville-noire"
+    },
+    "code": {
+      "id": "MU15_ville-noire",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.402",
+      "lon": "57.695"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

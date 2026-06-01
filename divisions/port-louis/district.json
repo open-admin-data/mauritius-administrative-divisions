@@ -1,0 +1,29 @@
+{
+  "id": "MU11",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Port-Louis",
+    "en": "Port Louis",
+    "slug": "port-louis"
+  },
+  "code": {
+    "id": "MU11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.169",
+    "lon": "57.514"
+  },
+  "metadata": {},
+  "source": {}
+}

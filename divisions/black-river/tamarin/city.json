@@ -1,0 +1,45 @@
+{
+  "id": "MU19_tamarin",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Tamarin",
+    "en": "Tamarin",
+    "slug": "tamarin"
+  },
+  "code": {
+    "id": "MU19_tamarin",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU19",
+    "level": 1,
+    "name": {
+      "local": "Riviиre Noire",
+      "en": "Black River",
+      "slug": "black-river"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.317",
+    "lon": "57.383"
+  },
+  "metadata": {},
+  "source": {}
+}

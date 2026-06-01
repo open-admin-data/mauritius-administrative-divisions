@@ -1,0 +1,45 @@
+{
+  "id": "MU17_engrais-martial",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Engrais Martial",
+    "en": "Engrais Martial",
+    "slug": "engrais-martial"
+  },
+  "code": {
+    "id": "MU17_engrais-martial",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.3",
+    "lon": "57.509"
+  },
+  "metadata": {},
+  "source": {}
+}

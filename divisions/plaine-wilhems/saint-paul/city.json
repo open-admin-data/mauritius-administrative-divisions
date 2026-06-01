@@ -1,0 +1,45 @@
+{
+  "id": "MU17_saint-paul",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Saint Paul",
+    "en": "Saint Paul",
+    "slug": "saint-paul"
+  },
+  "code": {
+    "id": "MU17_saint-paul",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.288",
+    "lon": "57.504"
+  },
+  "metadata": {},
+  "source": {}
+}

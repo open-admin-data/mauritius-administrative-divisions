@@ -1,0 +1,45 @@
+{
+  "id": "MU12_terre-rouge",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Terre Rouge",
+    "en": "Terre Rouge",
+    "slug": "terre-rouge"
+  },
+  "code": {
+    "id": "MU12_terre-rouge",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.128",
+    "lon": "57.531"
+  },
+  "metadata": {},
+  "source": {}
+}

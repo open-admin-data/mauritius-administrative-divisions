@@ -1,0 +1,29 @@
+{
+  "id": "MU13",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Riviиre du Rempart",
+    "en": "Riviere du Rempart",
+    "slug": "riviere-du-rempart"
+  },
+  "code": {
+    "id": "MU13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 0
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}

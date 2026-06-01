@@ -1,0 +1,21 @@
+# Ebène
+
+[Home](../../../) &gt; [Plaine Wilhems](../) > **Ebène**
+
+Ebène is a city in Mauritius, under Plaine Wilhems.
+
+## Overview
+
+| Item | Details |
+|------|---------|
+| Code | MU17_ebne |
+| Coordinates | -20.244, 57.49 |
+| Parent | Plaine Wilhems |
+
+## Data Files
+
+- [city.json](city.json) — City metadata
+
+---
+
+<- Back to [Plaine Wilhems](../)

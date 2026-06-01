@@ -1,0 +1,45 @@
+{
+  "id": "MU12_la-cocoterie",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "La Cocoterie",
+    "en": "La Cocoterie",
+    "slug": "la-cocoterie"
+  },
+  "code": {
+    "id": "MU12_la-cocoterie",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.132",
+    "lon": "57.502"
+  },
+  "metadata": {},
+  "source": {}
+}

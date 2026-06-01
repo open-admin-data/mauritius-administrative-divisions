@@ -1,0 +1,45 @@
+{
+  "id": "MU17_glen-park",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Glen Park",
+    "en": "Glen Park",
+    "slug": "glen-park"
+  },
+  "code": {
+    "id": "MU17_glen-park",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.321",
+    "lon": "57.478"
+  },
+  "metadata": {},
+  "source": {}
+}

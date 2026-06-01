@@ -1,0 +1,39 @@
+# Black River — Mauritius Administrative Divisions
+
+> 6 citys
+> Code: MU19
+> Coordinates: -20.326, 57.391
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Bambous
+
+Code: MU19_bambous, Coordinates: -20.26, 57.415
+
+
+### Mare Samson
+
+Code: MU19_mare-samson, Coordinates: -20.171, 57.442
+
+
+### Petit Verger
+
+Code: MU19_petit-verger, Coordinates: -20.176, 57.434
+
+
+### Petite Rivière
+
+Code: MU19_petite-rivire, Coordinates: -20.189, 57.445
+
+
+### Richelieu
+
+Code: MU19_richelieu, Coordinates: -20.193, 57.459
+
+
+### Tamarin
+
+Code: MU19_tamarin, Coordinates: -20.317, 57.383
+
+

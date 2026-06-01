@@ -1,0 +1,29 @@
+{
+  "id": "MU12",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pamplemousses",
+    "en": "Pamplemousses",
+    "slug": "pamplemousses"
+  },
+  "code": {
+    "id": "MU12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.098",
+    "lon": "57.572"
+  },
+  "metadata": {},
+  "source": {}
+}

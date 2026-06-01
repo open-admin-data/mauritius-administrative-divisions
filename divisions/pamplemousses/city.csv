@@ -1,0 +1,20 @@
+id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
+MU12_arsenal,Arsenal,Arsenal,arsenal,MU12_arsenal,-20.106,57.541
+MU12_baie-du-tombeau,Baie du Tombeau,Baie du Tombeau,baie-du-tombeau,MU12_baie-du-tombeau,-20.119,57.491
+MU12_bois-marchand,Bois Marchand,Bois Marchand,bois-marchand,MU12_bois-marchand,-20.123,57.533
+MU12_bois-pignolet,Bois Pignolet,Bois Pignolet,bois-pignolet,MU12_bois-pignolet,-20.132,57.545
+MU12_bon-air,Bon Air,Bon Air,bon-air,MU12_bon-air,-20.062,57.562
+MU12_crve-coeur,Crève Coeur,Crève Coeur,crve-coeur,MU12_crve-coeur,-20.191,57.557
+MU12_fond-du-sac,Fond du Sac,Fond du Sac,fond-du-sac,MU12_fond-du-sac,-20.046,57.585
+MU12_khoyratty,Khoyratty,Khoyratty,khoyratty,MU12_khoyratty,-20.121,57.547
+MU12_la-cocoterie,La Cocoterie,La Cocoterie,la-cocoterie,MU12_la-cocoterie,-20.132,57.502
+MU12_le-hochet,Le Hochet,Le Hochet,le-hochet,MU12_le-hochet,-20.135,57.521
+MU12_lonbourg,Léonbourg,Léonbourg,lonbourg,MU12_lonbourg,-20.114,57.497
+MU12_long-mountain,Long Mountain,Long Mountain,long-mountain,MU12_long-mountain,-20.143,57.562
+MU12_morcellemont-saint-andr,Morcellemont Saint André,Morcellemont Saint André,morcellemont-saint-andr,MU12_morcellemont-saint-andr,-20.073,57.558
+MU12_riche-terre,Riche Terre,Riche Terre,riche-terre,MU12_riche-terre,-20.133,57.525
+MU12_richeterre,Richeterre,Richeterre,richeterre,MU12_richeterre,-20.117,57.5
+MU12_solitude,Solitude,Solitude,solitude,MU12_solitude,-20.077,57.539
+MU12_terre-rouge,Terre Rouge,Terre Rouge,terre-rouge,MU12_terre-rouge,-20.128,57.531
+MU12_triolet,Triolet,Triolet,triolet,MU12_triolet,-20.055,57.545
+MU12_trou-aux-biches,Trou aux Biches,Trou aux Biches,trou-aux-biches,MU12_trou-aux-biches,-20.045,57.546

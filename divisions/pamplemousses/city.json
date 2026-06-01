@@ -1,0 +1,857 @@
+[
+  {
+    "id": "MU12_arsenal",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Arsenal",
+      "en": "Arsenal",
+      "slug": "arsenal"
+    },
+    "code": {
+      "id": "MU12_arsenal",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.106",
+      "lon": "57.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_baie-du-tombeau",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Baie du Tombeau",
+      "en": "Baie du Tombeau",
+      "slug": "baie-du-tombeau"
+    },
+    "code": {
+      "id": "MU12_baie-du-tombeau",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.119",
+      "lon": "57.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_bois-marchand",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bois Marchand",
+      "en": "Bois Marchand",
+      "slug": "bois-marchand"
+    },
+    "code": {
+      "id": "MU12_bois-marchand",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.123",
+      "lon": "57.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_bois-pignolet",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bois Pignolet",
+      "en": "Bois Pignolet",
+      "slug": "bois-pignolet"
+    },
+    "code": {
+      "id": "MU12_bois-pignolet",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.132",
+      "lon": "57.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_bon-air",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bon Air",
+      "en": "Bon Air",
+      "slug": "bon-air"
+    },
+    "code": {
+      "id": "MU12_bon-air",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.062",
+      "lon": "57.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_crve-coeur",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Crève Coeur",
+      "en": "Crève Coeur",
+      "slug": "crve-coeur"
+    },
+    "code": {
+      "id": "MU12_crve-coeur",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.191",
+      "lon": "57.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_fond-du-sac",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Fond du Sac",
+      "en": "Fond du Sac",
+      "slug": "fond-du-sac"
+    },
+    "code": {
+      "id": "MU12_fond-du-sac",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.046",
+      "lon": "57.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_khoyratty",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Khoyratty",
+      "en": "Khoyratty",
+      "slug": "khoyratty"
+    },
+    "code": {
+      "id": "MU12_khoyratty",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.121",
+      "lon": "57.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_la-cocoterie",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Cocoterie",
+      "en": "La Cocoterie",
+      "slug": "la-cocoterie"
+    },
+    "code": {
+      "id": "MU12_la-cocoterie",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.132",
+      "lon": "57.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_le-hochet",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Le Hochet",
+      "en": "Le Hochet",
+      "slug": "le-hochet"
+    },
+    "code": {
+      "id": "MU12_le-hochet",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.135",
+      "lon": "57.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_lonbourg",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Léonbourg",
+      "en": "Léonbourg",
+      "slug": "lonbourg"
+    },
+    "code": {
+      "id": "MU12_lonbourg",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.114",
+      "lon": "57.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_long-mountain",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Long Mountain",
+      "en": "Long Mountain",
+      "slug": "long-mountain"
+    },
+    "code": {
+      "id": "MU12_long-mountain",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.143",
+      "lon": "57.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_morcellemont-saint-andr",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Morcellemont Saint André",
+      "en": "Morcellemont Saint André",
+      "slug": "morcellemont-saint-andr"
+    },
+    "code": {
+      "id": "MU12_morcellemont-saint-andr",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.073",
+      "lon": "57.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_riche-terre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Riche Terre",
+      "en": "Riche Terre",
+      "slug": "riche-terre"
+    },
+    "code": {
+      "id": "MU12_riche-terre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.133",
+      "lon": "57.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_richeterre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Richeterre",
+      "en": "Richeterre",
+      "slug": "richeterre"
+    },
+    "code": {
+      "id": "MU12_richeterre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.117",
+      "lon": "57.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_solitude",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Solitude",
+      "en": "Solitude",
+      "slug": "solitude"
+    },
+    "code": {
+      "id": "MU12_solitude",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.077",
+      "lon": "57.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_terre-rouge",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Terre Rouge",
+      "en": "Terre Rouge",
+      "slug": "terre-rouge"
+    },
+    "code": {
+      "id": "MU12_terre-rouge",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.128",
+      "lon": "57.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_triolet",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Triolet",
+      "en": "Triolet",
+      "slug": "triolet"
+    },
+    "code": {
+      "id": "MU12_triolet",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.055",
+      "lon": "57.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_trou-aux-biches",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Trou aux Biches",
+      "en": "Trou aux Biches",
+      "slug": "trou-aux-biches"
+    },
+    "code": {
+      "id": "MU12_trou-aux-biches",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.045",
+      "lon": "57.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

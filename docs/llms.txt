@@ -1,0 +1,74 @@
+# Mauritius Administrative Divisions
+
+> Open dataset of Mauritius's administrative hierarchy:
+> 12 districts, 111 citys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total districts: 12
+- Total citys: 111
+- Coordinates: included (all levels)
+- Last updated: 2026-06-01
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/data/all-district.json)
+- [All citys (JSON)](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/data/all-city.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/data/schema.json)
+
+## Browse by District
+
+- [Black River](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/black-river/) — 6 citys
+- [Flacq](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/flacq/) — 8 citys
+- [Grand Port](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/grand-port/) — 11 citys
+- [Moka](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/moka/) — 9 citys
+- [Pamplemousses](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/pamplemousses/) — 19 citys
+- [Plaine Wilhems](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/plaine-wilhems/) — 46 citys
+- [Port Louis](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/port-louis/) — 2 citys
+- [Riviere du Rempart](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/riviere-du-rempart/) — 0 citys
+- [Savanne](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/savanne/) — 8 citys
+- [Saint Brandon Islands](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/saint-brandon-islands/) — 0 citys
+- [Rodriguez Island](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/rodriguez-island/) — 2 citys
+- [North Islands](https://github.com/open-admin-data/mauritius-administrative-divisions/tree/main/divisions/north-islands/) — 0 citys
+
+## Per-District Full Data
+
+- [Black River](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/black-river.txt)
+- [Flacq](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/flacq.txt)
+- [Grand Port](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/grand-port.txt)
+- [Moka](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/moka.txt)
+- [Pamplemousses](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/pamplemousses.txt)
+- [Plaine Wilhems](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/plaine-wilhems.txt)
+- [Port Louis](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/port-louis.txt)
+- [Riviere du Rempart](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/riviere-du-rempart.txt)
+- [Savanne](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/savanne.txt)
+- [Saint Brandon Islands](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/saint-brandon-islands.txt)
+- [Rodriguez Island](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/rodriguez-island.txt)
+- [North Islands](https://raw.githubusercontent.com/open-admin-data/mauritius-administrative-divisions/main/docs/llms-full/north-islands.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (district), 2 (city)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Mauritius Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/mauritius-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

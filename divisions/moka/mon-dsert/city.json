@@ -1,0 +1,45 @@
+{
+  "id": "MU18_mon-dsert",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Mon Désert",
+    "en": "Mon Désert",
+    "slug": "mon-dsert"
+  },
+  "code": {
+    "id": "MU18_mon-dsert",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU18",
+    "level": 1,
+    "name": {
+      "local": "Moka",
+      "en": "Moka",
+      "slug": "moka"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.226",
+    "lon": "57.535"
+  },
+  "metadata": {},
+  "source": {}
+}

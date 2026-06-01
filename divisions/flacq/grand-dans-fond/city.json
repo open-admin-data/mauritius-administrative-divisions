@@ -1,0 +1,45 @@
+{
+  "id": "MU14_grand-dans-fond",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Grand dans Fond",
+    "en": "Grand dans Fond",
+    "slug": "grand-dans-fond"
+  },
+  "code": {
+    "id": "MU14_grand-dans-fond",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU14",
+    "level": 1,
+    "name": {
+      "local": "Flacq",
+      "en": "Flacq",
+      "slug": "flacq"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.181",
+    "lon": "57.667"
+  },
+  "metadata": {},
+  "source": {}
+}

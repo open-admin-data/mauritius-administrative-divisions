@@ -1,0 +1,45 @@
+{
+  "id": "MU17_camp-la-savanne",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Camp La Savanne",
+    "en": "Camp La Savanne",
+    "slug": "camp-la-savanne"
+  },
+  "code": {
+    "id": "MU17_camp-la-savanne",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.325",
+    "lon": "57.469"
+  },
+  "metadata": {},
+  "source": {}
+}

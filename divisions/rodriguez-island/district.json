@@ -1,0 +1,29 @@
+{
+  "id": "MU21",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Оle Rodrigues",
+    "en": "Rodriguez Island",
+    "slug": "rodriguez-island"
+  },
+  "code": {
+    "id": "MU21",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-19.719",
+    "lon": "63.416"
+  },
+  "metadata": {},
+  "source": {}
+}

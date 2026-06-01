@@ -1,0 +1,45 @@
+{
+  "id": "MU16_saint-felix",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Saint Felix",
+    "en": "Saint Felix",
+    "slug": "saint-felix"
+  },
+  "code": {
+    "id": "MU16_saint-felix",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU16",
+    "level": 1,
+    "name": {
+      "local": "Savannah",
+      "en": "Savanne",
+      "slug": "savanne"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.502",
+    "lon": "57.461"
+  },
+  "metadata": {},
+  "source": {}
+}

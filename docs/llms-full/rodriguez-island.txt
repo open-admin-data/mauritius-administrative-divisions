@@ -1,0 +1,19 @@
+# Rodriguez Island — Mauritius Administrative Divisions
+
+> 2 citys
+> Code: MU21
+> Coordinates: -19.719, 63.416
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Baie aux Huîtres
+
+Code: MU21_baie-aux-hutres, Coordinates: -19.729, 63.361
+
+
+### Port Mathurin
+
+Code: MU21_port-mathurin, Coordinates: -19.683, 63.421
+
+

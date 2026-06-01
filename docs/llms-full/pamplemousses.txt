@@ -1,0 +1,104 @@
+# Pamplemousses — Mauritius Administrative Divisions
+
+> 19 citys
+> Code: MU12
+> Coordinates: -20.098, 57.572
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Arsenal
+
+Code: MU12_arsenal, Coordinates: -20.106, 57.541
+
+
+### Baie du Tombeau
+
+Code: MU12_baie-du-tombeau, Coordinates: -20.119, 57.491
+
+
+### Bois Marchand
+
+Code: MU12_bois-marchand, Coordinates: -20.123, 57.533
+
+
+### Bois Pignolet
+
+Code: MU12_bois-pignolet, Coordinates: -20.132, 57.545
+
+
+### Bon Air
+
+Code: MU12_bon-air, Coordinates: -20.062, 57.562
+
+
+### Crève Coeur
+
+Code: MU12_crve-coeur, Coordinates: -20.191, 57.557
+
+
+### Fond du Sac
+
+Code: MU12_fond-du-sac, Coordinates: -20.046, 57.585
+
+
+### Khoyratty
+
+Code: MU12_khoyratty, Coordinates: -20.121, 57.547
+
+
+### La Cocoterie
+
+Code: MU12_la-cocoterie, Coordinates: -20.132, 57.502
+
+
+### Le Hochet
+
+Code: MU12_le-hochet, Coordinates: -20.135, 57.521
+
+
+### Léonbourg
+
+Code: MU12_lonbourg, Coordinates: -20.114, 57.497
+
+
+### Long Mountain
+
+Code: MU12_long-mountain, Coordinates: -20.143, 57.562
+
+
+### Morcellemont Saint André
+
+Code: MU12_morcellemont-saint-andr, Coordinates: -20.073, 57.558
+
+
+### Riche Terre
+
+Code: MU12_riche-terre, Coordinates: -20.133, 57.525
+
+
+### Richeterre
+
+Code: MU12_richeterre, Coordinates: -20.117, 57.5
+
+
+### Solitude
+
+Code: MU12_solitude, Coordinates: -20.077, 57.539
+
+
+### Terre Rouge
+
+Code: MU12_terre-rouge, Coordinates: -20.128, 57.531
+
+
+### Triolet
+
+Code: MU12_triolet, Coordinates: -20.055, 57.545
+
+
+### Trou aux Biches
+
+Code: MU12_trou-aux-biches, Coordinates: -20.045, 57.546
+
+

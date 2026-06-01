@@ -1,0 +1,45 @@
+{
+  "id": "MU12_fond-du-sac",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Fond du Sac",
+    "en": "Fond du Sac",
+    "slug": "fond-du-sac"
+  },
+  "code": {
+    "id": "MU12_fond-du-sac",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.046",
+    "lon": "57.585"
+  },
+  "metadata": {},
+  "source": {}
+}

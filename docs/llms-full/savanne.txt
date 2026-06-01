@@ -1,0 +1,49 @@
+# Savanne — Mauritius Administrative Divisions
+
+> 8 citys
+> Code: MU16
+> Coordinates: -20.458, 57.497
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Bel Ombre
+
+Code: MU16_bel-ombre, Coordinates: -20.502, 57.406
+
+
+### Grand Bois
+
+Code: MU16_grand-bois, Coordinates: -20.419, 57.544
+
+
+### L’Union
+
+Code: MU16_lunion, Coordinates: -20.5, 57.467
+
+
+### Pomponnette
+
+Code: MU16_pomponnette, Coordinates: -20.509, 57.48
+
+
+### Riambel
+
+Code: MU16_riambel, Coordinates: -20.515, 57.5
+
+
+### Saint Felix
+
+Code: MU16_saint-felix, Coordinates: -20.502, 57.461
+
+
+### Souillac
+
+Code: MU16_souillac, Coordinates: -20.519, 57.525
+
+
+### Surinam
+
+Code: MU16_surinam, Coordinates: -20.51, 57.505
+
+

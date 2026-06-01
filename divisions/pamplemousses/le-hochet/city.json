@@ -1,0 +1,45 @@
+{
+  "id": "MU12_le-hochet",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Le Hochet",
+    "en": "Le Hochet",
+    "slug": "le-hochet"
+  },
+  "code": {
+    "id": "MU12_le-hochet",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.135",
+    "lon": "57.521"
+  },
+  "metadata": {},
+  "source": {}
+}

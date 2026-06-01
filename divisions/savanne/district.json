@@ -1,0 +1,29 @@
+{
+  "id": "MU16",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Savannah",
+    "en": "Savanne",
+    "slug": "savanne"
+  },
+  "code": {
+    "id": "MU16",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.458",
+    "lon": "57.497"
+  },
+  "metadata": {},
+  "source": {}
+}

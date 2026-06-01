@@ -1,0 +1,45 @@
+{
+  "id": "MU21_port-mathurin",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Port Mathurin",
+    "en": "Port Mathurin",
+    "slug": "port-mathurin"
+  },
+  "code": {
+    "id": "MU21_port-mathurin",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU21",
+    "level": 1,
+    "name": {
+      "local": "Оle Rodrigues",
+      "en": "Rodriguez Island",
+      "slug": "rodriguez-island"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU21",
+      "level": 1,
+      "name": {
+        "local": "Оle Rodrigues",
+        "en": "Rodriguez Island",
+        "slug": "rodriguez-island"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-19.683",
+    "lon": "63.421"
+  },
+  "metadata": {},
+  "source": {}
+}

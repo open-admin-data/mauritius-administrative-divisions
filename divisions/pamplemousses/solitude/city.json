@@ -1,0 +1,45 @@
+{
+  "id": "MU12_solitude",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Solitude",
+    "en": "Solitude",
+    "slug": "solitude"
+  },
+  "code": {
+    "id": "MU12_solitude",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.077",
+    "lon": "57.539"
+  },
+  "metadata": {},
+  "source": {}
+}

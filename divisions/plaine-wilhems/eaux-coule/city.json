@@ -1,0 +1,45 @@
+{
+  "id": "MU17_eaux-coule",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Eaux Coulée",
+    "en": "Eaux Coulée",
+    "slug": "eaux-coule"
+  },
+  "code": {
+    "id": "MU17_eaux-coule",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.304",
+    "lon": "57.517"
+  },
+  "metadata": {},
+  "source": {}
+}

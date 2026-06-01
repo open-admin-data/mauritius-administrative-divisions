@@ -1,0 +1,45 @@
+{
+  "id": "MU15_new-grove",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "New Grove",
+    "en": "New Grove",
+    "slug": "new-grove"
+  },
+  "code": {
+    "id": "MU15_new-grove",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU15",
+    "level": 1,
+    "name": {
+      "local": "Grand Port",
+      "en": "Grand Port",
+      "slug": "grand-port"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.409",
+    "lon": "57.614"
+  },
+  "metadata": {},
+  "source": {}
+}

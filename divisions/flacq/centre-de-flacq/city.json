@@ -1,0 +1,45 @@
+{
+  "id": "MU14_centre-de-flacq",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Centre de Flacq",
+    "en": "Centre de Flacq",
+    "slug": "centre-de-flacq"
+  },
+  "code": {
+    "id": "MU14_centre-de-flacq",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU14",
+    "level": 1,
+    "name": {
+      "local": "Flacq",
+      "en": "Flacq",
+      "slug": "flacq"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.2",
+    "lon": "57.718"
+  },
+  "metadata": {},
+  "source": {}
+}

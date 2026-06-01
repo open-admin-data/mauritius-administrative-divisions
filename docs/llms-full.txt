@@ -1,0 +1,35 @@
+# Mauritius Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Per-District Data Files
+
+- [Black River](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/black-river.txt) — 6 citys
+- [Flacq](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/flacq.txt) — 8 citys
+- [Grand Port](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/grand-port.txt) — 11 citys
+- [Moka](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/moka.txt) — 9 citys
+- [Pamplemousses](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/pamplemousses.txt) — 19 citys
+- [Plaine Wilhems](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/plaine-wilhems.txt) — 46 citys
+- [Port Louis](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/port-louis.txt) — 2 citys
+- [Riviere du Rempart](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/riviere-du-rempart.txt) — 0 citys
+- [Savanne](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/savanne.txt) — 8 citys
+- [Saint Brandon Islands](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/saint-brandon-islands.txt) — 0 citys
+- [Rodriguez Island](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/rodriguez-island.txt) — 2 citys
+- [North Islands](https://github.com/open-admin-data/mauritius-administrative-divisions/blob/main/docs/llms-full/north-islands.txt) — 0 citys
+
+## Summary
+
+| District | Citys | 
+|---|---|
+| Black River | 6 | 
+| Flacq | 8 | 
+| Grand Port | 11 | 
+| Moka | 9 | 
+| Pamplemousses | 19 | 
+| Plaine Wilhems | 46 | 
+| Port Louis | 2 | 
+| Riviere du Rempart | 0 | 
+| Savanne | 8 | 
+| Saint Brandon Islands | 0 | 
+| Rodriguez Island | 2 | 
+| North Islands | 0 | 

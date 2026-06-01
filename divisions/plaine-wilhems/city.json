@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "MU17_bagatelle",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bagatelle",
+      "en": "Bagatelle",
+      "slug": "bagatelle"
+    },
+    "code": {
+      "id": "MU17_bagatelle",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.256",
+      "lon": "57.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_beau-bassin",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Beau Bassin",
+      "en": "Beau Bassin",
+      "slug": "beau-bassin"
+    },
+    "code": {
+      "id": "MU17_beau-bassin",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.228",
+      "lon": "57.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_belle-toile",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belle Étoile",
+      "en": "Belle Étoile",
+      "slug": "belle-toile"
+    },
+    "code": {
+      "id": "MU17_belle-toile",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.205",
+      "lon": "57.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_belle-terre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belle Terre",
+      "en": "Belle Terre",
+      "slug": "belle-terre"
+    },
+    "code": {
+      "id": "MU17_belle-terre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.266",
+      "lon": "57.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_bonne-terre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bonne Terre",
+      "en": "Bonne Terre",
+      "slug": "bonne-terre"
+    },
+    "code": {
+      "id": "MU17_bonne-terre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.288",
+      "lon": "57.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-caval",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Caval",
+      "en": "Camp Caval",
+      "slug": "camp-caval"
+    },
+    "code": {
+      "id": "MU17_camp-caval",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.32",
+      "lon": "57.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-fouquereaux",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Fouquereaux",
+      "en": "Camp Fouquereaux",
+      "slug": "camp-fouquereaux"
+    },
+    "code": {
+      "id": "MU17_camp-fouquereaux",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.287",
+      "lon": "57.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-la-savanne",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp La Savanne",
+      "en": "Camp La Savanne",
+      "slug": "camp-la-savanne"
+    },
+    "code": {
+      "id": "MU17_camp-la-savanne",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.325",
+      "lon": "57.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-mapou",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Mapou",
+      "en": "Camp Mapou",
+      "slug": "camp-mapou"
+    },
+    "code": {
+      "id": "MU17_camp-mapou",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.332",
+      "lon": "57.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-roches",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Roches",
+      "en": "Camp Roches",
+      "slug": "camp-roches"
+    },
+    "code": {
+      "id": "MU17_camp-roches",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.322",
+      "lon": "57.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_carreau-la-liane",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Carreau La Liane",
+      "en": "Carreau La Liane",
+      "slug": "carreau-la-liane"
+    },
+    "code": {
+      "id": "MU17_carreau-la-liane",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.281",
+      "lon": "57.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_chbel",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Chébel",
+      "en": "Chébel",
+      "slug": "chbel"
+    },
+    "code": {
+      "id": "MU17_chbel",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.203",
+      "lon": "57.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_cinq-arpents",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Cinq Arpents",
+      "en": "Cinq Arpents",
+      "slug": "cinq-arpents"
+    },
+    "code": {
+      "id": "MU17_cinq-arpents",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.271",
+      "lon": "57.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_coromandel",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Coromandel",
+      "en": "Coromandel",
+      "slug": "coromandel"
+    },
+    "code": {
+      "id": "MU17_coromandel",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.188",
+      "lon": "57.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_curepipe",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Curepipe",
+      "en": "Curepipe",
+      "slug": "curepipe"
+    },
+    "code": {
+      "id": "MU17_curepipe",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.317",
+      "lon": "57.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_eaux-coule",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Eaux Coulée",
+      "en": "Eaux Coulée",
+      "slug": "eaux-coule"
+    },
+    "code": {
+      "id": "MU17_eaux-coule",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.304",
+      "lon": "57.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_ebne",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Ebène",
+      "en": "Ebène",
+      "slug": "ebne"
+    },
+    "code": {
+      "id": "MU17_ebne",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.244",
+      "lon": "57.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_engrais-cathan",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Engrais Cathan",
+      "en": "Engrais Cathan",
+      "slug": "engrais-cathan"
+    },
+    "code": {
+      "id": "MU17_engrais-cathan",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.299",
+      "lon": "57.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_engrais-martial",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Engrais Martial",
+      "en": "Engrais Martial",
+      "slug": "engrais-martial"
+    },
+    "code": {
+      "id": "MU17_engrais-martial",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.3",
+      "lon": "57.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_floral",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Floréal",
+      "en": "Floréal",
+      "slug": "floral"
+    },
+    "code": {
+      "id": "MU17_floral",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.309",
+      "lon": "57.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_forest-side",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Forest Side",
+      "en": "Forest Side",
+      "slug": "forest-side"
+    },
+    "code": {
+      "id": "MU17_forest-side",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.32",
+      "lon": "57.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_glen-park",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Glen Park",
+      "en": "Glen Park",
+      "slug": "glen-park"
+    },
+    "code": {
+      "id": "MU17_glen-park",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.321",
+      "lon": "57.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_highlands",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Highlands",
+      "en": "Highlands",
+      "slug": "highlands"
+    },
+    "code": {
+      "id": "MU17_highlands",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.278",
+      "lon": "57.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_holyrood",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Holyrood",
+      "en": "Holyrood",
+      "slug": "holyrood"
+    },
+    "code": {
+      "id": "MU17_holyrood",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.31",
+      "lon": "57.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-croise",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Croisée",
+      "en": "La Croisée",
+      "slug": "la-croise"
+    },
+    "code": {
+      "id": "MU17_la-croise",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.319",
+      "lon": "57.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-marie",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Marie",
+      "en": "La Marie",
+      "slug": "la-marie"
+    },
+    "code": {
+      "id": "MU17_la-marie",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.335",
+      "lon": "57.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-rotraite",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Rotraite",
+      "en": "La Rotraite",
+      "slug": "la-rotraite"
+    },
+    "code": {
+      "id": "MU17_la-rotraite",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.2",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-source",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Source",
+      "en": "La Source",
+      "slug": "la-source"
+    },
+    "code": {
+      "id": "MU17_la-source",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.271",
+      "lon": "57.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_les-casernes",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Les Casernes",
+      "en": "Les Casernes",
+      "slug": "les-casernes"
+    },
+    "code": {
+      "id": "MU17_les-casernes",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.326",
+      "lon": "57.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_malherbes",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Malherbes",
+      "en": "Malherbes",
+      "slug": "malherbes"
+    },
+    "code": {
+      "id": "MU17_malherbes",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.309",
+      "lon": "57.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_mesnil",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mesnil",
+      "en": "Mesnil",
+      "slug": "mesnil"
+    },
+    "code": {
+      "id": "MU17_mesnil",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.29",
+      "lon": "57.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_pellegrin",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Pellegrin",
+      "en": "Pellegrin",
+      "slug": "pellegrin"
+    },
+    "code": {
+      "id": "MU17_pellegrin",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.259",
+      "lon": "57.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_petit-camp",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Petit Camp",
+      "en": "Petit Camp",
+      "slug": "petit-camp"
+    },
+    "code": {
+      "id": "MU17_petit-camp",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.27",
+      "lon": "57.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_phoenix",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Phoenix",
+      "en": "Phoenix",
+      "slug": "phoenix"
+    },
+    "code": {
+      "id": "MU17_phoenix",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.287",
+      "lon": "57.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_plaisance",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Plaisance",
+      "en": "Plaisance",
+      "slug": "plaisance"
+    },
+    "code": {
+      "id": "MU17_plaisance",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.242",
+      "lon": "57.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_quatre-bornes",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Quatre Bornes",
+      "en": "Quatre Bornes",
+      "slug": "quatre-bornes"
+    },
+    "code": {
+      "id": "MU17_quatre-bornes",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.25",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_runion",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Réunion",
+      "en": "Réunion",
+      "slug": "runion"
+    },
+    "code": {
+      "id": "MU17_runion",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.309",
+      "lon": "57.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_river-side",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "River Side",
+      "en": "River Side",
+      "slug": "river-side"
+    },
+    "code": {
+      "id": "MU17_river-side",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.277",
+      "lon": "57.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_rose-hill",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Rose Hill",
+      "en": "Rose Hill",
+      "slug": "rose-hill"
+    },
+    "code": {
+      "id": "MU17_rose-hill",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.244",
+      "lon": "57.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_saint-antoine",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Saint Antoine",
+      "en": "Saint Antoine",
+      "slug": "saint-antoine"
+    },
+    "code": {
+      "id": "MU17_saint-antoine",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.281",
+      "lon": "57.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_saint-paul",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Saint Paul",
+      "en": "Saint Paul",
+      "slug": "saint-paul"
+    },
+    "code": {
+      "id": "MU17_saint-paul",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.288",
+      "lon": "57.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_solfrino",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Solférino",
+      "en": "Solférino",
+      "slug": "solfrino"
+    },
+    "code": {
+      "id": "MU17_solfrino",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.291",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_stanley",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Stanley",
+      "en": "Stanley",
+      "slug": "stanley"
+    },
+    "code": {
+      "id": "MU17_stanley",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.25",
+      "lon": "57.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_trianon",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Trianon",
+      "en": "Trianon",
+      "slug": "trianon"
+    },
+    "code": {
+      "id": "MU17_trianon",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.256",
+      "lon": "57.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_vacoas",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Vacoas",
+      "en": "Vacoas",
+      "slug": "vacoas"
+    },
+    "code": {
+      "id": "MU17_vacoas",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.298",
+      "lon": "57.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_valentina",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Valentina",
+      "en": "Valentina",
+      "slug": "valentina"
+    },
+    "code": {
+      "id": "MU17_valentina",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.276",
+      "lon": "57.506"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

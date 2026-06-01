@@ -1,0 +1,29 @@
+{
+  "id": "MU14",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Flacq",
+    "en": "Flacq",
+    "slug": "flacq"
+  },
+  "code": {
+    "id": "MU14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.222",
+    "lon": "57.714"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "MU18",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Moka",
+    "en": "Moka",
+    "slug": "moka"
+  },
+  "code": {
+    "id": "MU18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.252",
+    "lon": "57.57"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MU12_khoyratty",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Khoyratty",
+    "en": "Khoyratty",
+    "slug": "khoyratty"
+  },
+  "code": {
+    "id": "MU12_khoyratty",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.121",
+    "lon": "57.547"
+  },
+  "metadata": {},
+  "source": {}
+}

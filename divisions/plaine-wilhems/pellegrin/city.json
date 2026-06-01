@@ -1,0 +1,45 @@
+{
+  "id": "MU17_pellegrin",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Pellegrin",
+    "en": "Pellegrin",
+    "slug": "pellegrin"
+  },
+  "code": {
+    "id": "MU17_pellegrin",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.259",
+    "lon": "57.49"
+  },
+  "metadata": {},
+  "source": {}
+}

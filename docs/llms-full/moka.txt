@@ -1,0 +1,54 @@
+# Moka — Mauritius Administrative Divisions
+
+> 9 citys
+> Code: MU18
+> Coordinates: -20.252, 57.57
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Belle Rose
+
+Code: MU18_belle-rose, Coordinates: -20.215, 57.518
+
+
+### Camp Auguste
+
+Code: MU18_camp-auguste, Coordinates: -20.241, 57.535
+
+
+### Côte d’Or
+
+Code: MU18_cte-dor, Coordinates: -20.249, 57.536
+
+
+### Moka
+
+Code: MU18_moka, Coordinates: -20.219, 57.496
+
+
+### Mon Désert
+
+Code: MU18_mon-dsert, Coordinates: -20.226, 57.535
+
+
+### Petit Verger
+
+Code: MU18_petit-verger, Coordinates: -20.216, 57.526
+
+
+### Quartier Militaire
+
+Code: MU18_quartier-militaire, Coordinates: -20.25, 57.55
+
+
+### Rivière Baptiste
+
+Code: MU18_rivire-baptiste, Coordinates: -20.21, 57.536
+
+
+### Saint Pierre
+
+Code: MU18_saint-pierre, Coordinates: -20.217, 57.517
+
+

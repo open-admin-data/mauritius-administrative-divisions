@@ -1,0 +1,45 @@
+{
+  "id": "MU14_quatre-cocos",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Quatre Cocos",
+    "en": "Quatre Cocos",
+    "slug": "quatre-cocos"
+  },
+  "code": {
+    "id": "MU14_quatre-cocos",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU14",
+    "level": 1,
+    "name": {
+      "local": "Flacq",
+      "en": "Flacq",
+      "slug": "flacq"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.208",
+    "lon": "57.763"
+  },
+  "metadata": {},
+  "source": {}
+}

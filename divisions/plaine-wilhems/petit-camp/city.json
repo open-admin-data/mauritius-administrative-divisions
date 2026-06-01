@@ -1,0 +1,45 @@
+{
+  "id": "MU17_petit-camp",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Petit Camp",
+    "en": "Petit Camp",
+    "slug": "petit-camp"
+  },
+  "code": {
+    "id": "MU17_petit-camp",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.27",
+    "lon": "57.498"
+  },
+  "metadata": {},
+  "source": {}
+}

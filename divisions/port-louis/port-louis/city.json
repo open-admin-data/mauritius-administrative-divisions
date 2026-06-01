@@ -1,0 +1,45 @@
+{
+  "id": "MU11_port-louis",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Port Louis",
+    "en": "Port Louis",
+    "slug": "port-louis"
+  },
+  "code": {
+    "id": "MU11_port-louis",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU11",
+    "level": 1,
+    "name": {
+      "local": "Port-Louis",
+      "en": "Port Louis",
+      "slug": "port-louis"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU11",
+      "level": 1,
+      "name": {
+        "local": "Port-Louis",
+        "en": "Port Louis",
+        "slug": "port-louis"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.162",
+    "lon": "57.499"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MU16_surinam",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Surinam",
+    "en": "Surinam",
+    "slug": "surinam"
+  },
+  "code": {
+    "id": "MU16_surinam",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU16",
+    "level": 1,
+    "name": {
+      "local": "Savannah",
+      "en": "Savanne",
+      "slug": "savanne"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.51",
+    "lon": "57.505"
+  },
+  "metadata": {},
+  "source": {}
+}

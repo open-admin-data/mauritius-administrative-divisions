@@ -1,0 +1,4997 @@
+[
+  {
+    "id": "MU11_port-louis",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Port Louis",
+      "en": "Port Louis",
+      "slug": "port-louis"
+    },
+    "code": {
+      "id": "MU11_port-louis",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU11",
+      "level": 1,
+      "name": {
+        "local": "Port-Louis",
+        "en": "Port Louis",
+        "slug": "port-louis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU11",
+        "level": 1,
+        "name": {
+          "local": "Port-Louis",
+          "en": "Port Louis",
+          "slug": "port-louis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.162",
+      "lon": "57.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_quatre-bornes",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Quatre Bornes",
+      "en": "Quatre Bornes",
+      "slug": "quatre-bornes"
+    },
+    "code": {
+      "id": "MU17_quatre-bornes",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.25",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_curepipe",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Curepipe",
+      "en": "Curepipe",
+      "slug": "curepipe"
+    },
+    "code": {
+      "id": "MU17_curepipe",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.317",
+      "lon": "57.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_triolet",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Triolet",
+      "en": "Triolet",
+      "slug": "triolet"
+    },
+    "code": {
+      "id": "MU12_triolet",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.055",
+      "lon": "57.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_quartier-militaire",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Quartier Militaire",
+      "en": "Quartier Militaire",
+      "slug": "quartier-militaire"
+    },
+    "code": {
+      "id": "MU18_quartier-militaire",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.25",
+      "lon": "57.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_bel-air",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bel Air",
+      "en": "Bel Air",
+      "slug": "bel-air"
+    },
+    "code": {
+      "id": "MU14_bel-air",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.258",
+      "lon": "57.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_centre-de-flacq",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Centre de Flacq",
+      "en": "Centre de Flacq",
+      "slug": "centre-de-flacq"
+    },
+    "code": {
+      "id": "MU14_centre-de-flacq",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.2",
+      "lon": "57.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_mahbourg",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mahébourg",
+      "en": "Mahébourg",
+      "slug": "mahbourg"
+    },
+    "code": {
+      "id": "MU15_mahbourg",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.4",
+      "lon": "57.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU19_bambous",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bambous",
+      "en": "Bambous",
+      "slug": "bambous"
+    },
+    "code": {
+      "id": "MU19_bambous",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU19",
+        "level": 1,
+        "name": {
+          "local": "Riviиre Noire",
+          "en": "Black River",
+          "slug": "black-river"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.26",
+      "lon": "57.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_le-hochet",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Le Hochet",
+      "en": "Le Hochet",
+      "slug": "le-hochet"
+    },
+    "code": {
+      "id": "MU12_le-hochet",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.135",
+      "lon": "57.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_baie-du-tombeau",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Baie du Tombeau",
+      "en": "Baie du Tombeau",
+      "slug": "baie-du-tombeau"
+    },
+    "code": {
+      "id": "MU12_baie-du-tombeau",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.119",
+      "lon": "57.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_rose-belle",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Rose Belle",
+      "en": "Rose Belle",
+      "slug": "rose-belle"
+    },
+    "code": {
+      "id": "MU15_rose-belle",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.402",
+      "lon": "57.606"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_lalmatie",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Lalmatie",
+      "en": "Lalmatie",
+      "slug": "lalmatie"
+    },
+    "code": {
+      "id": "MU14_lalmatie",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.018",
+      "lon": "57.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_surinam",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Surinam",
+      "en": "Surinam",
+      "slug": "surinam"
+    },
+    "code": {
+      "id": "MU16_surinam",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.51",
+      "lon": "57.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_plaine-magnien",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Plaine Magnien",
+      "en": "Plaine Magnien",
+      "slug": "plaine-magnien"
+    },
+    "code": {
+      "id": "MU15_plaine-magnien",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.429",
+      "lon": "57.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_moka",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Moka",
+      "en": "Moka",
+      "slug": "moka"
+    },
+    "code": {
+      "id": "MU18_moka",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.219",
+      "lon": "57.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_grand-bois",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Grand Bois",
+      "en": "Grand Bois",
+      "slug": "grand-bois"
+    },
+    "code": {
+      "id": "MU16_grand-bois",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.419",
+      "lon": "57.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_beau-vallon",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Beau Vallon",
+      "en": "Beau Vallon",
+      "slug": "beau-vallon"
+    },
+    "code": {
+      "id": "MU15_beau-vallon",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.425",
+      "lon": "57.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU21_port-mathurin",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Port Mathurin",
+      "en": "Port Mathurin",
+      "slug": "port-mathurin"
+    },
+    "code": {
+      "id": "MU21_port-mathurin",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU21",
+      "level": 1,
+      "name": {
+        "local": "Оle Rodrigues",
+        "en": "Rodriguez Island",
+        "slug": "rodriguez-island"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU21",
+        "level": 1,
+        "name": {
+          "local": "Оle Rodrigues",
+          "en": "Rodriguez Island",
+          "slug": "rodriguez-island"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.683",
+      "lon": "63.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_quatre-cocos",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Quatre Cocos",
+      "en": "Quatre Cocos",
+      "slug": "quatre-cocos"
+    },
+    "code": {
+      "id": "MU14_quatre-cocos",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.208",
+      "lon": "57.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_fond-du-sac",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Fond du Sac",
+      "en": "Fond du Sac",
+      "slug": "fond-du-sac"
+    },
+    "code": {
+      "id": "MU12_fond-du-sac",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.046",
+      "lon": "57.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_souillac",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Souillac",
+      "en": "Souillac",
+      "slug": "souillac"
+    },
+    "code": {
+      "id": "MU16_souillac",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.519",
+      "lon": "57.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_trois-boutiques",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Trois Boutiques",
+      "en": "Trois Boutiques",
+      "slug": "trois-boutiques"
+    },
+    "code": {
+      "id": "MU15_trois-boutiques",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.45",
+      "lon": "57.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU19_tamarin",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Tamarin",
+      "en": "Tamarin",
+      "slug": "tamarin"
+    },
+    "code": {
+      "id": "MU19_tamarin",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU19",
+        "level": 1,
+        "name": {
+          "local": "Riviиre Noire",
+          "en": "Black River",
+          "slug": "black-river"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.317",
+      "lon": "57.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_arsenal",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Arsenal",
+      "en": "Arsenal",
+      "slug": "arsenal"
+    },
+    "code": {
+      "id": "MU12_arsenal",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.106",
+      "lon": "57.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_crve-coeur",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Crève Coeur",
+      "en": "Crève Coeur",
+      "slug": "crve-coeur"
+    },
+    "code": {
+      "id": "MU12_crve-coeur",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.191",
+      "lon": "57.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU21_baie-aux-hutres",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Baie aux Huîtres",
+      "en": "Baie aux Huîtres",
+      "slug": "baie-aux-hutres"
+    },
+    "code": {
+      "id": "MU21_baie-aux-hutres",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU21",
+      "level": 1,
+      "name": {
+        "local": "Оle Rodrigues",
+        "en": "Rodriguez Island",
+        "slug": "rodriguez-island"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU21",
+        "level": 1,
+        "name": {
+          "local": "Оle Rodrigues",
+          "en": "Rodriguez Island",
+          "slug": "rodriguez-island"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-19.729",
+      "lon": "63.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_bel-ombre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bel Ombre",
+      "en": "Bel Ombre",
+      "slug": "bel-ombre"
+    },
+    "code": {
+      "id": "MU16_bel-ombre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.502",
+      "lon": "57.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_ebne",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Ebène",
+      "en": "Ebène",
+      "slug": "ebne"
+    },
+    "code": {
+      "id": "MU17_ebne",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.244",
+      "lon": "57.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU19_richelieu",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Richelieu",
+      "en": "Richelieu",
+      "slug": "richelieu"
+    },
+    "code": {
+      "id": "MU19_richelieu",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU19",
+        "level": 1,
+        "name": {
+          "local": "Riviиre Noire",
+          "en": "Black River",
+          "slug": "black-river"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.193",
+      "lon": "57.459"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_terre-rouge",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Terre Rouge",
+      "en": "Terre Rouge",
+      "slug": "terre-rouge"
+    },
+    "code": {
+      "id": "MU12_terre-rouge",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.128",
+      "lon": "57.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU19_petite-rivire",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Petite Rivière",
+      "en": "Petite Rivière",
+      "slug": "petite-rivire"
+    },
+    "code": {
+      "id": "MU19_petite-rivire",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU19",
+        "level": 1,
+        "name": {
+          "local": "Riviиre Noire",
+          "en": "Black River",
+          "slug": "black-river"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.189",
+      "lon": "57.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-marie",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Marie",
+      "en": "La Marie",
+      "slug": "la-marie"
+    },
+    "code": {
+      "id": "MU17_la-marie",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.335",
+      "lon": "57.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_rose-hill",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Rose Hill",
+      "en": "Rose Hill",
+      "slug": "rose-hill"
+    },
+    "code": {
+      "id": "MU17_rose-hill",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.244",
+      "lon": "57.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_plaisance",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Plaisance",
+      "en": "Plaisance",
+      "slug": "plaisance"
+    },
+    "code": {
+      "id": "MU17_plaisance",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.242",
+      "lon": "57.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_stanley",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Stanley",
+      "en": "Stanley",
+      "slug": "stanley"
+    },
+    "code": {
+      "id": "MU17_stanley",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.25",
+      "lon": "57.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_beau-bassin",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Beau Bassin",
+      "en": "Beau Bassin",
+      "slug": "beau-bassin"
+    },
+    "code": {
+      "id": "MU17_beau-bassin",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.228",
+      "lon": "57.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-source",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Source",
+      "en": "La Source",
+      "slug": "la-source"
+    },
+    "code": {
+      "id": "MU17_la-source",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.271",
+      "lon": "57.462"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_engrais-martial",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Engrais Martial",
+      "en": "Engrais Martial",
+      "slug": "engrais-martial"
+    },
+    "code": {
+      "id": "MU17_engrais-martial",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.3",
+      "lon": "57.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_floral",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Floréal",
+      "en": "Floréal",
+      "slug": "floral"
+    },
+    "code": {
+      "id": "MU17_floral",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.309",
+      "lon": "57.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_eaux-coule",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Eaux Coulée",
+      "en": "Eaux Coulée",
+      "slug": "eaux-coule"
+    },
+    "code": {
+      "id": "MU17_eaux-coule",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.304",
+      "lon": "57.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_malherbes",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Malherbes",
+      "en": "Malherbes",
+      "slug": "malherbes"
+    },
+    "code": {
+      "id": "MU17_malherbes",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.309",
+      "lon": "57.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_carreau-la-liane",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Carreau La Liane",
+      "en": "Carreau La Liane",
+      "slug": "carreau-la-liane"
+    },
+    "code": {
+      "id": "MU17_carreau-la-liane",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.281",
+      "lon": "57.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU19_mare-samson",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mare Samson",
+      "en": "Mare Samson",
+      "slug": "mare-samson"
+    },
+    "code": {
+      "id": "MU19_mare-samson",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU19",
+        "level": 1,
+        "name": {
+          "local": "Riviиre Noire",
+          "en": "Black River",
+          "slug": "black-river"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.171",
+      "lon": "57.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_pellegrin",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Pellegrin",
+      "en": "Pellegrin",
+      "slug": "pellegrin"
+    },
+    "code": {
+      "id": "MU17_pellegrin",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.259",
+      "lon": "57.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-caval",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Caval",
+      "en": "Camp Caval",
+      "slug": "camp-caval"
+    },
+    "code": {
+      "id": "MU17_camp-caval",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.32",
+      "lon": "57.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU19_petit-verger",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Petit Verger",
+      "en": "Petit Verger",
+      "slug": "petit-verger"
+    },
+    "code": {
+      "id": "MU19_petit-verger",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU19",
+      "level": 1,
+      "name": {
+        "local": "Riviиre Noire",
+        "en": "Black River",
+        "slug": "black-river"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU19",
+        "level": 1,
+        "name": {
+          "local": "Riviиre Noire",
+          "en": "Black River",
+          "slug": "black-river"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.176",
+      "lon": "57.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_petit-camp",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Petit Camp",
+      "en": "Petit Camp",
+      "slug": "petit-camp"
+    },
+    "code": {
+      "id": "MU17_petit-camp",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.27",
+      "lon": "57.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_riche-terre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Riche Terre",
+      "en": "Riche Terre",
+      "slug": "riche-terre"
+    },
+    "code": {
+      "id": "MU12_riche-terre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.133",
+      "lon": "57.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_chbel",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Chébel",
+      "en": "Chébel",
+      "slug": "chbel"
+    },
+    "code": {
+      "id": "MU17_chbel",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.203",
+      "lon": "57.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU11_grand-river-north-west",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Grand River North West",
+      "en": "Grand River North West",
+      "slug": "grand-river-north-west"
+    },
+    "code": {
+      "id": "MU11_grand-river-north-west",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU11",
+      "level": 1,
+      "name": {
+        "local": "Port-Louis",
+        "en": "Port Louis",
+        "slug": "port-louis"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU11",
+        "level": 1,
+        "name": {
+          "local": "Port-Louis",
+          "en": "Port Louis",
+          "slug": "port-louis"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.178",
+      "lon": "57.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_les-casernes",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Les Casernes",
+      "en": "Les Casernes",
+      "slug": "les-casernes"
+    },
+    "code": {
+      "id": "MU17_les-casernes",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.326",
+      "lon": "57.499"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-rotraite",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Rotraite",
+      "en": "La Rotraite",
+      "slug": "la-rotraite"
+    },
+    "code": {
+      "id": "MU17_la-rotraite",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.2",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_coromandel",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Coromandel",
+      "en": "Coromandel",
+      "slug": "coromandel"
+    },
+    "code": {
+      "id": "MU17_coromandel",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.188",
+      "lon": "57.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_belle-toile",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belle Étoile",
+      "en": "Belle Étoile",
+      "slug": "belle-toile"
+    },
+    "code": {
+      "id": "MU17_belle-toile",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.205",
+      "lon": "57.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_forest-side",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Forest Side",
+      "en": "Forest Side",
+      "slug": "forest-side"
+    },
+    "code": {
+      "id": "MU17_forest-side",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.32",
+      "lon": "57.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_engrais-cathan",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Engrais Cathan",
+      "en": "Engrais Cathan",
+      "slug": "engrais-cathan"
+    },
+    "code": {
+      "id": "MU17_engrais-cathan",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.299",
+      "lon": "57.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_solfrino",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Solférino",
+      "en": "Solférino",
+      "slug": "solfrino"
+    },
+    "code": {
+      "id": "MU17_solfrino",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.291",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_bonne-terre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bonne Terre",
+      "en": "Bonne Terre",
+      "slug": "bonne-terre"
+    },
+    "code": {
+      "id": "MU17_bonne-terre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.288",
+      "lon": "57.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_river-side",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "River Side",
+      "en": "River Side",
+      "slug": "river-side"
+    },
+    "code": {
+      "id": "MU17_river-side",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.277",
+      "lon": "57.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_trianon",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Trianon",
+      "en": "Trianon",
+      "slug": "trianon"
+    },
+    "code": {
+      "id": "MU17_trianon",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.256",
+      "lon": "57.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_vacoas",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Vacoas",
+      "en": "Vacoas",
+      "slug": "vacoas"
+    },
+    "code": {
+      "id": "MU17_vacoas",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.298",
+      "lon": "57.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_ville-noire",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Ville Noire",
+      "en": "Ville Noire",
+      "slug": "ville-noire"
+    },
+    "code": {
+      "id": "MU15_ville-noire",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.402",
+      "lon": "57.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_holyrood",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Holyrood",
+      "en": "Holyrood",
+      "slug": "holyrood"
+    },
+    "code": {
+      "id": "MU17_holyrood",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.31",
+      "lon": "57.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_bois-marchand",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bois Marchand",
+      "en": "Bois Marchand",
+      "slug": "bois-marchand"
+    },
+    "code": {
+      "id": "MU12_bois-marchand",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.123",
+      "lon": "57.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_bois-pignolet",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bois Pignolet",
+      "en": "Bois Pignolet",
+      "slug": "bois-pignolet"
+    },
+    "code": {
+      "id": "MU12_bois-pignolet",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.132",
+      "lon": "57.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_la-cocoterie",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Cocoterie",
+      "en": "La Cocoterie",
+      "slug": "la-cocoterie"
+    },
+    "code": {
+      "id": "MU12_la-cocoterie",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.132",
+      "lon": "57.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_lonbourg",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Léonbourg",
+      "en": "Léonbourg",
+      "slug": "lonbourg"
+    },
+    "code": {
+      "id": "MU12_lonbourg",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.114",
+      "lon": "57.497"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_richeterre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Richeterre",
+      "en": "Richeterre",
+      "slug": "richeterre"
+    },
+    "code": {
+      "id": "MU12_richeterre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.117",
+      "lon": "57.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-la-savanne",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp La Savanne",
+      "en": "Camp La Savanne",
+      "slug": "camp-la-savanne"
+    },
+    "code": {
+      "id": "MU17_camp-la-savanne",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.325",
+      "lon": "57.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-roches",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Roches",
+      "en": "Camp Roches",
+      "slug": "camp-roches"
+    },
+    "code": {
+      "id": "MU17_camp-roches",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.322",
+      "lon": "57.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_mesnil",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mesnil",
+      "en": "Mesnil",
+      "slug": "mesnil"
+    },
+    "code": {
+      "id": "MU17_mesnil",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.29",
+      "lon": "57.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_la-croise",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Croisée",
+      "en": "La Croisée",
+      "slug": "la-croise"
+    },
+    "code": {
+      "id": "MU17_la-croise",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.319",
+      "lon": "57.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_glen-park",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Glen Park",
+      "en": "Glen Park",
+      "slug": "glen-park"
+    },
+    "code": {
+      "id": "MU17_glen-park",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.321",
+      "lon": "57.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_runion",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Réunion",
+      "en": "Réunion",
+      "slug": "runion"
+    },
+    "code": {
+      "id": "MU17_runion",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.309",
+      "lon": "57.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-mapou",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Mapou",
+      "en": "Camp Mapou",
+      "slug": "camp-mapou"
+    },
+    "code": {
+      "id": "MU17_camp-mapou",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.332",
+      "lon": "57.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_la-rosa",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "La Rosa",
+      "en": "La Rosa",
+      "slug": "la-rosa"
+    },
+    "code": {
+      "id": "MU15_la-rosa",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.414",
+      "lon": "57.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_new-grove",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "New Grove",
+      "en": "New Grove",
+      "slug": "new-grove"
+    },
+    "code": {
+      "id": "MU15_new-grove",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.409",
+      "lon": "57.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_phoenix",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Phoenix",
+      "en": "Phoenix",
+      "slug": "phoenix"
+    },
+    "code": {
+      "id": "MU17_phoenix",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.287",
+      "lon": "57.502"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_saint-paul",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Saint Paul",
+      "en": "Saint Paul",
+      "slug": "saint-paul"
+    },
+    "code": {
+      "id": "MU17_saint-paul",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.288",
+      "lon": "57.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_mare-dalbert",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mare d’Albert",
+      "en": "Mare d’Albert",
+      "slug": "mare-dalbert"
+    },
+    "code": {
+      "id": "MU15_mare-dalbert",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.419",
+      "lon": "57.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_morcellemont-saint-andr",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Morcellemont Saint André",
+      "en": "Morcellemont Saint André",
+      "slug": "morcellemont-saint-andr"
+    },
+    "code": {
+      "id": "MU12_morcellemont-saint-andr",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.073",
+      "lon": "57.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_gros-billot",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Gros Billot",
+      "en": "Gros Billot",
+      "slug": "gros-billot"
+    },
+    "code": {
+      "id": "MU15_gros-billot",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.416",
+      "lon": "57.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU15_bois-doiseaux",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bois d’Oiseaux",
+      "en": "Bois d’Oiseaux",
+      "slug": "bois-doiseaux"
+    },
+    "code": {
+      "id": "MU15_bois-doiseaux",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU15",
+      "level": 1,
+      "name": {
+        "local": "Grand Port",
+        "en": "Grand Port",
+        "slug": "grand-port"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU15",
+        "level": 1,
+        "name": {
+          "local": "Grand Port",
+          "en": "Grand Port",
+          "slug": "grand-port"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.413",
+      "lon": "57.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_camp-fouquereaux",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Fouquereaux",
+      "en": "Camp Fouquereaux",
+      "slug": "camp-fouquereaux"
+    },
+    "code": {
+      "id": "MU17_camp-fouquereaux",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.287",
+      "lon": "57.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_khoyratty",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Khoyratty",
+      "en": "Khoyratty",
+      "slug": "khoyratty"
+    },
+    "code": {
+      "id": "MU12_khoyratty",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.121",
+      "lon": "57.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_bagatelle",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bagatelle",
+      "en": "Bagatelle",
+      "slug": "bagatelle"
+    },
+    "code": {
+      "id": "MU17_bagatelle",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.256",
+      "lon": "57.52"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_highlands",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Highlands",
+      "en": "Highlands",
+      "slug": "highlands"
+    },
+    "code": {
+      "id": "MU17_highlands",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.278",
+      "lon": "57.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_valentina",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Valentina",
+      "en": "Valentina",
+      "slug": "valentina"
+    },
+    "code": {
+      "id": "MU17_valentina",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.276",
+      "lon": "57.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_belle-terre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belle Terre",
+      "en": "Belle Terre",
+      "slug": "belle-terre"
+    },
+    "code": {
+      "id": "MU17_belle-terre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.266",
+      "lon": "57.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_saint-antoine",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Saint Antoine",
+      "en": "Saint Antoine",
+      "slug": "saint-antoine"
+    },
+    "code": {
+      "id": "MU17_saint-antoine",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.281",
+      "lon": "57.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_grand-dans-fond",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Grand dans Fond",
+      "en": "Grand dans Fond",
+      "slug": "grand-dans-fond"
+    },
+    "code": {
+      "id": "MU14_grand-dans-fond",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.181",
+      "lon": "57.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_solitude",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Solitude",
+      "en": "Solitude",
+      "slug": "solitude"
+    },
+    "code": {
+      "id": "MU12_solitude",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.077",
+      "lon": "57.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_bon-air",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bon Air",
+      "en": "Bon Air",
+      "slug": "bon-air"
+    },
+    "code": {
+      "id": "MU12_bon-air",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.062",
+      "lon": "57.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU17_cinq-arpents",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Cinq Arpents",
+      "en": "Cinq Arpents",
+      "slug": "cinq-arpents"
+    },
+    "code": {
+      "id": "MU17_cinq-arpents",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU17",
+        "level": 1,
+        "name": {
+          "local": "Plaines Wilhems",
+          "en": "Plaine Wilhems",
+          "slug": "plaine-wilhems"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.271",
+      "lon": "57.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_saint-pierre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Saint Pierre",
+      "en": "Saint Pierre",
+      "slug": "saint-pierre"
+    },
+    "code": {
+      "id": "MU18_saint-pierre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.217",
+      "lon": "57.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_rivire-baptiste",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Rivière Baptiste",
+      "en": "Rivière Baptiste",
+      "slug": "rivire-baptiste"
+    },
+    "code": {
+      "id": "MU18_rivire-baptiste",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.21",
+      "lon": "57.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_petit-verger",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Petit Verger",
+      "en": "Petit Verger",
+      "slug": "petit-verger"
+    },
+    "code": {
+      "id": "MU18_petit-verger",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.216",
+      "lon": "57.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_belle-rose",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belle Rose",
+      "en": "Belle Rose",
+      "slug": "belle-rose"
+    },
+    "code": {
+      "id": "MU18_belle-rose",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.215",
+      "lon": "57.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_lunion",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "L’Union",
+      "en": "L’Union",
+      "slug": "lunion"
+    },
+    "code": {
+      "id": "MU16_lunion",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.5",
+      "lon": "57.467"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_pomponnette",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Pomponnette",
+      "en": "Pomponnette",
+      "slug": "pomponnette"
+    },
+    "code": {
+      "id": "MU16_pomponnette",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.509",
+      "lon": "57.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_saint-felix",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Saint Felix",
+      "en": "Saint Felix",
+      "slug": "saint-felix"
+    },
+    "code": {
+      "id": "MU16_saint-felix",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.502",
+      "lon": "57.461"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_mdine",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Médine",
+      "en": "Médine",
+      "slug": "mdine"
+    },
+    "code": {
+      "id": "MU14_mdine",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.242",
+      "lon": "57.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_bel-tang",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bel Étang",
+      "en": "Bel Étang",
+      "slug": "bel-tang"
+    },
+    "code": {
+      "id": "MU14_bel-tang",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.24",
+      "lon": "57.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_mon-dsert",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Mon Désert",
+      "en": "Mon Désert",
+      "slug": "mon-dsert"
+    },
+    "code": {
+      "id": "MU18_mon-dsert",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.226",
+      "lon": "57.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_camp-auguste",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Camp Auguste",
+      "en": "Camp Auguste",
+      "slug": "camp-auguste"
+    },
+    "code": {
+      "id": "MU18_camp-auguste",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.241",
+      "lon": "57.535"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU18_cte-dor",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Côte d’Or",
+      "en": "Côte d’Or",
+      "slug": "cte-dor"
+    },
+    "code": {
+      "id": "MU18_cte-dor",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU18",
+      "level": 1,
+      "name": {
+        "local": "Moka",
+        "en": "Moka",
+        "slug": "moka"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU18",
+        "level": 1,
+        "name": {
+          "local": "Moka",
+          "en": "Moka",
+          "slug": "moka"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.249",
+      "lon": "57.536"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_trou-aux-biches",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Trou aux Biches",
+      "en": "Trou aux Biches",
+      "slug": "trou-aux-biches"
+    },
+    "code": {
+      "id": "MU12_trou-aux-biches",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.045",
+      "lon": "57.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_belvdre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belvédère",
+      "en": "Belvédère",
+      "slug": "belvdre"
+    },
+    "code": {
+      "id": "MU14_belvdre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.196",
+      "lon": "57.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU16_riambel",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Riambel",
+      "en": "Riambel",
+      "slug": "riambel"
+    },
+    "code": {
+      "id": "MU16_riambel",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU16",
+      "level": 1,
+      "name": {
+        "local": "Savannah",
+        "en": "Savanne",
+        "slug": "savanne"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU16",
+        "level": 1,
+        "name": {
+          "local": "Savannah",
+          "en": "Savanne",
+          "slug": "savanne"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.515",
+      "lon": "57.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU12_long-mountain",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Long Mountain",
+      "en": "Long Mountain",
+      "slug": "long-mountain"
+    },
+    "code": {
+      "id": "MU12_long-mountain",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU12",
+        "level": 1,
+        "name": {
+          "local": "Pamplemousses",
+          "en": "Pamplemousses",
+          "slug": "pamplemousses"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.143",
+      "lon": "57.562"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

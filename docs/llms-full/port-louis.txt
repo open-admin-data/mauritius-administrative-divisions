@@ -1,0 +1,19 @@
+# Port Louis — Mauritius Administrative Divisions
+
+> 2 citys
+> Code: MU11
+> Coordinates: -20.169, 57.514
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Grand River North West
+
+Code: MU11_grand-river-north-west, Coordinates: -20.178, 57.477
+
+
+### Port Louis
+
+Code: MU11_port-louis, Coordinates: -20.162, 57.499
+
+

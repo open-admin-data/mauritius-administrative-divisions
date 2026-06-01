@@ -1,0 +1,239 @@
+# Plaine Wilhems — Mauritius Administrative Divisions
+
+> 46 citys
+> Code: MU17
+> Coordinates: -20.302, 57.519
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Bagatelle
+
+Code: MU17_bagatelle, Coordinates: -20.256, 57.52
+
+
+### Beau Bassin
+
+Code: MU17_beau-bassin, Coordinates: -20.228, 57.468
+
+
+### Belle Étoile
+
+Code: MU17_belle-toile, Coordinates: -20.205, 57.471
+
+
+### Belle Terre
+
+Code: MU17_belle-terre, Coordinates: -20.266, 57.522
+
+
+### Bonne Terre
+
+Code: MU17_bonne-terre, Coordinates: -20.288, 57.476
+
+
+### Camp Caval
+
+Code: MU17_camp-caval, Coordinates: -20.32, 57.502
+
+
+### Camp Fouquereaux
+
+Code: MU17_camp-fouquereaux, Coordinates: -20.287, 57.521
+
+
+### Camp La Savanne
+
+Code: MU17_camp-la-savanne, Coordinates: -20.325, 57.469
+
+
+### Camp Mapou
+
+Code: MU17_camp-mapou, Coordinates: -20.332, 57.465
+
+
+### Camp Roches
+
+Code: MU17_camp-roches, Coordinates: -20.322, 57.468
+
+
+### Carreau La Liane
+
+Code: MU17_carreau-la-liane, Coordinates: -20.281, 57.476
+
+
+### Chébel
+
+Code: MU17_chbel, Coordinates: -20.203, 57.458
+
+
+### Cinq Arpents
+
+Code: MU17_cinq-arpents, Coordinates: -20.271, 57.531
+
+
+### Coromandel
+
+Code: MU17_coromandel, Coordinates: -20.188, 57.466
+
+
+### Curepipe
+
+Code: MU17_curepipe, Coordinates: -20.317, 57.517
+
+
+### Eaux Coulée
+
+Code: MU17_eaux-coule, Coordinates: -20.304, 57.517
+
+
+### Ebène
+
+Code: MU17_ebne, Coordinates: -20.244, 57.49
+
+
+### Engrais Cathan
+
+Code: MU17_engrais-cathan, Coordinates: -20.299, 57.519
+
+
+### Engrais Martial
+
+Code: MU17_engrais-martial, Coordinates: -20.3, 57.509
+
+
+### Floréal
+
+Code: MU17_floral, Coordinates: -20.309, 57.501
+
+
+### Forest Side
+
+Code: MU17_forest-side, Coordinates: -20.32, 57.531
+
+
+### Glen Park
+
+Code: MU17_glen-park, Coordinates: -20.321, 57.478
+
+
+### Highlands
+
+Code: MU17_highlands, Coordinates: -20.278, 57.516
+
+
+### Holyrood
+
+Code: MU17_holyrood, Coordinates: -20.31, 57.468
+
+
+### La Croisée
+
+Code: MU17_la-croise, Coordinates: -20.319, 57.478
+
+
+### La Marie
+
+Code: MU17_la-marie, Coordinates: -20.335, 57.485
+
+
+### La Rotraite
+
+Code: MU17_la-rotraite, Coordinates: -20.2, 57.467
+
+
+### La Source
+
+Code: MU17_la-source, Coordinates: -20.271, 57.462
+
+
+### Les Casernes
+
+Code: MU17_les-casernes, Coordinates: -20.326, 57.499
+
+
+### Malherbes
+
+Code: MU17_malherbes, Coordinates: -20.309, 57.525
+
+
+### Mesnil
+
+Code: MU17_mesnil, Coordinates: -20.29, 57.512
+
+
+### Pellegrin
+
+Code: MU17_pellegrin, Coordinates: -20.259, 57.49
+
+
+### Petit Camp
+
+Code: MU17_petit-camp, Coordinates: -20.27, 57.498
+
+
+### Phoenix
+
+Code: MU17_phoenix, Coordinates: -20.287, 57.502
+
+
+### Plaisance
+
+Code: MU17_plaisance, Coordinates: -20.242, 57.461
+
+
+### Quatre Bornes
+
+Code: MU17_quatre-bornes, Coordinates: -20.25, 57.467
+
+
+### Réunion
+
+Code: MU17_runion, Coordinates: -20.309, 57.488
+
+
+### River Side
+
+Code: MU17_river-side, Coordinates: -20.277, 57.497
+
+
+### Rose Hill
+
+Code: MU17_rose-hill, Coordinates: -20.244, 57.472
+
+
+### Saint Antoine
+
+Code: MU17_saint-antoine, Coordinates: -20.281, 57.524
+
+
+### Saint Paul
+
+Code: MU17_saint-paul, Coordinates: -20.288, 57.504
+
+
+### Solférino
+
+Code: MU17_solfrino, Coordinates: -20.291, 57.467
+
+
+### Stanley
+
+Code: MU17_stanley, Coordinates: -20.25, 57.46
+
+
+### Trianon
+
+Code: MU17_trianon, Coordinates: -20.256, 57.494
+
+
+### Vacoas
+
+Code: MU17_vacoas, Coordinates: -20.298, 57.478
+
+
+### Valentina
+
+Code: MU17_valentina, Coordinates: -20.276, 57.506
+
+

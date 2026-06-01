@@ -1,0 +1,362 @@
+[
+  {
+    "id": "MU14_bel-air",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bel Air",
+      "en": "Bel Air",
+      "slug": "bel-air"
+    },
+    "code": {
+      "id": "MU14_bel-air",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.258",
+      "lon": "57.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_bel-tang",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Bel Étang",
+      "en": "Bel Étang",
+      "slug": "bel-tang"
+    },
+    "code": {
+      "id": "MU14_bel-tang",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.24",
+      "lon": "57.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_belvdre",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Belvédère",
+      "en": "Belvédère",
+      "slug": "belvdre"
+    },
+    "code": {
+      "id": "MU14_belvdre",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.196",
+      "lon": "57.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_centre-de-flacq",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Centre de Flacq",
+      "en": "Centre de Flacq",
+      "slug": "centre-de-flacq"
+    },
+    "code": {
+      "id": "MU14_centre-de-flacq",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.2",
+      "lon": "57.718"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_grand-dans-fond",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Grand dans Fond",
+      "en": "Grand dans Fond",
+      "slug": "grand-dans-fond"
+    },
+    "code": {
+      "id": "MU14_grand-dans-fond",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.181",
+      "lon": "57.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_lalmatie",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Lalmatie",
+      "en": "Lalmatie",
+      "slug": "lalmatie"
+    },
+    "code": {
+      "id": "MU14_lalmatie",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.018",
+      "lon": "57.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_mdine",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Médine",
+      "en": "Médine",
+      "slug": "mdine"
+    },
+    "code": {
+      "id": "MU14_mdine",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.242",
+      "lon": "57.642"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "MU14_quatre-cocos",
+    "level": 2,
+    "level_name": {
+      "local": "Ville",
+      "en": "City"
+    },
+    "name": {
+      "local": "Quatre Cocos",
+      "en": "Quatre Cocos",
+      "slug": "quatre-cocos"
+    },
+    "code": {
+      "id": "MU14_quatre-cocos",
+      "iso": null
+    },
+    "parent": {
+      "id": "MU14",
+      "level": 1,
+      "name": {
+        "local": "Flacq",
+        "en": "Flacq",
+        "slug": "flacq"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "MU14",
+        "level": 1,
+        "name": {
+          "local": "Flacq",
+          "en": "Flacq",
+          "slug": "flacq"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-20.208",
+      "lon": "57.763"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

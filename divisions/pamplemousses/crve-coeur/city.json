@@ -1,0 +1,45 @@
+{
+  "id": "MU12_crve-coeur",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Crève Coeur",
+    "en": "Crève Coeur",
+    "slug": "crve-coeur"
+  },
+  "code": {
+    "id": "MU12_crve-coeur",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.191",
+    "lon": "57.557"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "MU12_bon-air",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Bon Air",
+    "en": "Bon Air",
+    "slug": "bon-air"
+  },
+  "code": {
+    "id": "MU12_bon-air",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU12",
+    "level": 1,
+    "name": {
+      "local": "Pamplemousses",
+      "en": "Pamplemousses",
+      "slug": "pamplemousses"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU12",
+      "level": 1,
+      "name": {
+        "local": "Pamplemousses",
+        "en": "Pamplemousses",
+        "slug": "pamplemousses"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.062",
+    "lon": "57.562"
+  },
+  "metadata": {},
+  "source": {}
+}

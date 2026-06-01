@@ -1,0 +1,45 @@
+{
+  "id": "MU21_baie-aux-hutres",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Baie aux Huîtres",
+    "en": "Baie aux Huîtres",
+    "slug": "baie-aux-hutres"
+  },
+  "code": {
+    "id": "MU21_baie-aux-hutres",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU21",
+    "level": 1,
+    "name": {
+      "local": "Оle Rodrigues",
+      "en": "Rodriguez Island",
+      "slug": "rodriguez-island"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU21",
+      "level": 1,
+      "name": {
+        "local": "Оle Rodrigues",
+        "en": "Rodriguez Island",
+        "slug": "rodriguez-island"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-19.729",
+    "lon": "63.361"
+  },
+  "metadata": {},
+  "source": {}
+}

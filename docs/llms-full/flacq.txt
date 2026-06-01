@@ -1,0 +1,49 @@
+# Flacq — Mauritius Administrative Divisions
+
+> 8 citys
+> Code: MU14
+> Coordinates: -20.222, 57.714
+> Last updated: 2026-06-01. License: CC-BY-4.0.
+
+## Citys
+
+### Bel Air
+
+Code: MU14_bel-air, Coordinates: -20.258, 57.755
+
+
+### Bel Étang
+
+Code: MU14_bel-tang, Coordinates: -20.24, 57.656
+
+
+### Belvédère
+
+Code: MU14_belvdre, Coordinates: -20.196, 57.664
+
+
+### Centre de Flacq
+
+Code: MU14_centre-de-flacq, Coordinates: -20.2, 57.718
+
+
+### Grand dans Fond
+
+Code: MU14_grand-dans-fond, Coordinates: -20.181, 57.667
+
+
+### Lalmatie
+
+Code: MU14_lalmatie, Coordinates: -20.018, 57.58
+
+
+### Médine
+
+Code: MU14_mdine, Coordinates: -20.242, 57.642
+
+
+### Quatre Cocos
+
+Code: MU14_quatre-cocos, Coordinates: -20.208, 57.763
+
+

@@ -1,0 +1,29 @@
+{
+  "id": "MU19",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Riviиre Noire",
+    "en": "Black River",
+    "slug": "black-river"
+  },
+  "code": {
+    "id": "MU19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.326",
+    "lon": "57.391"
+  },
+  "metadata": {},
+  "source": {}
+}

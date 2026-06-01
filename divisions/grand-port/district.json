@@ -1,0 +1,29 @@
+{
+  "id": "MU15",
+  "level": 1,
+  "level_name": {
+    "local": "District",
+    "en": "District"
+  },
+  "name": {
+    "local": "Grand Port",
+    "en": "Grand Port",
+    "slug": "grand-port"
+  },
+  "code": {
+    "id": "MU15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.404",
+    "lon": "57.652"
+  },
+  "metadata": {},
+  "source": {}
+}

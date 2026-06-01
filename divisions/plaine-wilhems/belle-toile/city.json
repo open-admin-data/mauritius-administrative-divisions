@@ -1,0 +1,45 @@
+{
+  "id": "MU17_belle-toile",
+  "level": 2,
+  "level_name": {
+    "local": "Ville",
+    "en": "City"
+  },
+  "name": {
+    "local": "Belle Étoile",
+    "en": "Belle Étoile",
+    "slug": "belle-toile"
+  },
+  "code": {
+    "id": "MU17_belle-toile",
+    "iso": null
+  },
+  "parent": {
+    "id": "MU17",
+    "level": 1,
+    "name": {
+      "local": "Plaines Wilhems",
+      "en": "Plaine Wilhems",
+      "slug": "plaine-wilhems"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "MU17",
+      "level": 1,
+      "name": {
+        "local": "Plaines Wilhems",
+        "en": "Plaine Wilhems",
+        "slug": "plaine-wilhems"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "-20.205",
+    "lon": "57.471"
+  },
+  "metadata": {},
+  "source": {}
+}

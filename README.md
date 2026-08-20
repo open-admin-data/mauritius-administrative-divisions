@@ -11,9 +11,10 @@
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-08-19 |
+| Last Updated | 2026-08-20 |
 | Website | [openadmindata.org/mu](https://openadmindata.org/mu/) |
 | API | [openadmindata.org/api/mu](https://openadmindata.org/api/mu/) |
+| Flag | [PNG](https://onlygames.me/flags-png/mu/) · [SVG](https://onlygames.me/flags-svg/mu/) · [PDF](https://onlygames.me/flags-pdf/mu/) |
 | National Anthem | [🎵 Listen & Download Mauritius National Anthem MP3](https://onlygames.me/national-anthems/mu/) |
 
 ## Browse by District

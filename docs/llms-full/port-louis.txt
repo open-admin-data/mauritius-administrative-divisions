@@ -3,7 +3,7 @@
 > 2 citys
 > Code: MU11
 > Coordinates: -20.169, 57.514
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Citys
 

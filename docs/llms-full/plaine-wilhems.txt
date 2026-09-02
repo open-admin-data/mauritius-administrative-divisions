@@ -3,7 +3,7 @@
 > 46 citys
 > Code: MU17
 > Coordinates: -20.302, 57.519
-> Last updated: 2026-08-20. License: CC-BY-4.0.
+> Last updated: 2026-09-02. License: CC-BY-4.0.
 
 ## Citys
 

@@ -3,7 +3,7 @@
 > 8 citys
 > Code: MU16
 > Coordinates: -20.458, 57.497
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Citys
 
